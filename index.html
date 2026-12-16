@@ -4,502 +4,473 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nur Ainaa's Computer Science e-portfolio, showcasing skills, projects and career development in web application security.">
+  <meta name="description" content="Nur Ainaa's Computer Science and Network Security E-Portfolio">
   <title>Nur Ainaa | Professional E-Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header class="site-header">
+<header class="header">
   <nav class="navbar container">
-    <a href="#home" class="logo">NA<span>.</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <a class="logo" href="#home">NA<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#career">Career</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#development">Development</a></li>
-      <li><a href="#reflection">Reflection</a></li>
       <li><a href="#evidence">Evidence</a></li>
-      <li><a href="#references">References</a></li>
+      <li><a href="#reflection">Reflection</a></li>
     </ul>
   </nav>
 </header>
 
 <main>
-  <!-- HOME -->
   <section class="hero" id="home">
     <div class="container hero-grid">
       <div class="hero-content">
-        <p class="eyebrow">COMPUTER SCIENCE • UNISZA</p>
-        <p class="hero-greeting">Hello, welcome to my portfolio</p>
-        <h1>Nur Ainaa<br><span>Binti Mohd Ariff</span></h1>
-        <h2>Future Web Application Security Specialist</h2>
+        <p class="eyebrow">UNIVERSITY E-PORTFOLIO · COMPUTER SCIENCE</p>
+        <h1>Learning Today,<br><span>Securing Tomorrow.</span></h1>
+        <p class="hero-name">Nur Ainaa Binti Mohd Ariff</p>
         <p class="hero-description">
-          I am a Computer Science student with a growing interest in web development,
-          technology and cybersecurity. I am passionate about learning how to build
-          digital experiences that are useful, reliable and secure.
+          Computer Science student with an interest in web development,
+          technology and cybersecurity, aspiring to build secure and
+          reliable digital solutions.
         </p>
         <div class="hero-buttons">
-          <a href="#about" class="btn btn-primary">Explore My Portfolio</a>
-          <a href="#evidence" class="btn btn-outline">View My Work</a>
+          <a class="button primary" href="#about">Explore Portfolio</a>
+          <a class="button secondary" href="#career">Career Journey</a>
         </div>
-        <p class="hero-motto">Learning Today, Securing Tomorrow.</p>
+        <p class="hero-meta">Bachelor of Computer Science (Internet Computing) · Semester 5 · UniSZA</p>
       </div>
-      <div class="hero-visual">
-        <div class="photo-frame">
-          <img src="profile.jpg" alt="Portrait of Nur Ainaa">
-        </div>
-        <div class="photo-caption">
-          <span class="caption-line"></span>
-          <p>Curious mind. Continuous growth.</p>
-        </div>
+      <div class="hero-image-wrap">
+        <img src="profile.jpg" alt="Portrait of Nur Ainaa" class="profile-image">
+        <div class="image-caption">Computer Science · UniSZA</div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">GET TO KNOW ME</p>
-        <h2>About <span>Me</span></h2>
-        <p class="section-intro">A little introduction about my background, interests and journey as a Computer Science student.</p>
+        <p class="eyebrow">01 · INTRODUCTION</p>
+        <h2>About Me</h2>
+        <p>Getting to know my academic background, interests and experiences.</p>
       </div>
 
       <div class="about-grid">
-        <div class="about-copy">
-          <h3>My Journey in Technology</h3>
+        <article class="card about-main">
+          <h3>Who I Am</h3>
           <p>
-            My name is Nur Ainaa Binti Mohd Ariff, and I am currently pursuing
-            a Bachelor's Degree in Computer Science (Internet Computing) at
-            Universiti Sultan Zainal Abidin (UniSZA). I am now in Semester 5,
-            where I continue to strengthen my knowledge through academic
-            learning, practical assignments and project development.
+            I am a Bachelor of Computer Science (Internet Computing) student
+            at Universiti Sultan Zainal Abidin (UniSZA), currently in Semester 5.
+            My academic journey has strengthened my interest in technology,
+            web development and computer security.
           </p>
           <p>
-            Throughout my studies, I have gained exposure to programming,
-            web development, database systems and networking. These experiences
-            have encouraged me to explore the importance of creating applications
-            that are not only functional but also protected against security risks.
+            Through coursework, projects and extracurricular activities,
+            I continue to develop my technical knowledge, communication,
+            teamwork and problem-solving abilities. I am particularly
+            interested in understanding how web applications can be designed
+            and protected against security threats.
           </p>
-          <p>
-            Outside the classroom, I value teamwork and participation in
-            university activities. My experiences in part-time work, student
-            programmes and sports have helped me develop communication,
-            responsibility and time-management skills.
-          </p>
+        </article>
+
+        <article class="card profile-details">
+          <h3>Academic Profile</h3>
+          <div class="detail-row"><span>Programme</span><strong>Bachelor of Computer Science (Internet Computing)</strong></div>
+          <div class="detail-row"><span>University</span><strong>Universiti Sultan Zainal Abidin</strong></div>
+          <div class="detail-row"><span>Faculty</span><strong>Faculty of Informatics and Computing</strong></div>
+          <div class="detail-row"><span>Current Semester</span><strong>Semester 5</strong></div>
+          <div class="detail-row"><span>Career Interest</span><strong>Web Application Security</strong></div>
+        </article>
+      </div>
+
+      <div class="three-grid info-grid">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>Technical Interests</h3>
+          <p>Web development, application security, networking and emerging technologies.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>Personal Strengths</h3>
+          <p>Adaptability, responsibility, teamwork and willingness to learn new skills.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <h3>Work Experience</h3>
+          <p>Part-time experience in cashiering and customer service at SMO, bakery, clothing and tudung shops.</p>
+        </article>
+      </div>
+
+      <div class="club-panel card">
+        <div>
+          <p class="eyebrow">CAMPUS INVOLVEMENT</p>
+          <h3>Student Clubs & Activities</h3>
         </div>
-
-        <div class="profile-panel">
-          <div class="profile-panel-heading">
-            <span class="small-label">PERSONAL PROFILE</span>
-            <h3>At a Glance</h3>
+        <div class="club-list">
+          <div class="club-item">
+            <strong>Codex</strong>
+            <span>Club Member</span>
           </div>
-          <div class="profile-grid">
-            <div class="info-card">
-              <span class="info-label">Name</span>
-              <strong>Nur Ainaa Binti Mohd Ariff</strong>
-            </div>
-            <div class="info-card">
-              <span class="info-label">University</span>
-              <strong>Universiti Sultan Zainal Abidin</strong>
-            </div>
-            <div class="info-card">
-              <span class="info-label">Programme</span>
-              <strong>Bachelor's Degree in Computer Science (Internet Computing)</strong>
-            </div>
-            <div class="info-card">
-              <span class="info-label">Current Semester</span>
-              <strong>Semester 5</strong>
-            </div>
-            <div class="info-card">
-              <span class="info-label">Career Interest</span>
-              <strong>Web Application Security</strong>
-            <div class="content-card">
-    <h3>Codex</h3>
-    <p>Club Member</p>
-    <span class="tag">Student Club</span>
-</div>
-
-<div class="content-card">
-    <h3>RoboPro</h3>
-    <p>Transportation Committee Member (AJK Pengangkutan)</p>
-    <span class="tag">Student Club</span>
-    <p>
-        Assisted with transportation arrangements and supported
-        the smooth organisation of student programmes and activities.
-    </p>
-</div>
+          <div class="club-item">
+            <strong>RoboPro</strong>
+            <span>Transportation Committee Member (AJK Pengangkutan)</span>
           </div>
         </div>
+        <p class="muted">
+          Participation in student programmes, technical activities,
+          volunteering, sports and university activities has helped
+          strengthen my teamwork and organisational skills.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- CAREER -->
   <section class="section section-soft" id="career">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">MY PROFESSIONAL DIRECTION</p>
-        <h2>Career <span>Aspiration</span></h2>
-        <p class="section-intro">Exploring a career that combines application development with the responsibility of protecting digital information.</p>
-      </div>
-
-      <div class="career-feature">
-        <div class="career-feature-content">
-          <span class="small-label">MY CHOSEN CAREER</span>
-          <h3>Web Application<br>Security Specialist</h3>
-          <p>
-            A Web Application Security Specialist focuses on identifying,
-            assessing and reducing security weaknesses in web applications.
-            The role helps organisations protect user information, maintain
-            system reliability and improve trust in online services.
-          </p>
-        </div>
-        <div class="career-mark">
-          <span class="career-mark-icon">⌘</span>
-          <span>BUILD</span>
-          <span>PROTECT</span>
-          <span>IMPROVE</span>
-        </div>
+        <p class="eyebrow">02 · CAREER EXPLORATION</p>
+        <h2>Exploring Career Opportunities</h2>
+        <p>Different career pathways related to computer science and cybersecurity.</p>
       </div>
 
       <div class="three-grid">
-        <article class="content-card">
-          <span class="card-number">01</span>
-          <h3>Key Responsibilities</h3>
-          <ul class="styled-list">
-            <li>Identify potential vulnerabilities in web applications.</li>
-            <li>Review application security and access controls.</li>
-            <li>Recommend improvements to reduce security risks.</li>
-            <li>Support secure software development practices.</li>
+        <article class="card career-card">
+          <span class="card-number">CAREER 01</span>
+          <h3>Network Security Engineer</h3>
+          <p>Designs, implements and maintains security measures to protect organisational networks and infrastructure.</p>
+          <ul>
+            <li>Network monitoring</li>
+            <li>Firewall configuration</li>
+            <li>Network threat prevention</li>
           </ul>
         </article>
-        <article class="content-card">
-          <span class="card-number">02</span>
-          <h3>Required Knowledge</h3>
-          <ul class="styled-list">
-            <li>Web technologies and programming fundamentals.</li>
-            <li>Networking and database concepts.</li>
-            <li>Common web application security risks.</li>
-            <li>Secure coding and testing principles.</li>
+
+        <article class="card career-card featured">
+          <span class="card-number">CAREER 02 · SELECTED</span>
+          <h3>Web Application Security Specialist</h3>
+          <p>Identifies and reduces security vulnerabilities in web applications through secure development and security testing.</p>
+          <ul>
+            <li>Application vulnerability assessment</li>
+            <li>Secure coding practices</li>
+            <li>Web security testing</li>
           </ul>
         </article>
-        <article class="content-card">
-          <span class="card-number">03</span>
-          <h3>Professional Qualities</h3>
-          <ul class="styled-list">
-            <li>Analytical and problem-solving skills.</li>
-            <li>Attention to detail.</li>
-            <li>Communication and teamwork.</li>
-            <li>Willingness to learn continuously.</li>
+
+        <article class="card career-card">
+          <span class="card-number">CAREER 03</span>
+          <h3>Cybersecurity Analyst</h3>
+          <p>Monitors systems, investigates suspicious activities and supports the organisation's response to cybersecurity incidents.</p>
+          <ul>
+            <li>Security monitoring</li>
+            <li>Threat analysis</li>
+            <li>Incident response</li>
           </ul>
         </article>
       </div>
 
-      <div class="career-note">
-        <h3>Why This Career?</h3>
+      <div class="selected-career card">
+        <p class="eyebrow">MY SELECTED CAREER PATH</p>
+        <h3>Web Application Security Specialist</h3>
         <p>
-          I am interested in this career because web applications are widely
-          used in everyday life, from education to online services. I want to
-          understand how applications work and how security practices can
-          protect them. This career also gives me the opportunity to keep
-          learning as technology and cyber threats continue to develop.
+          I selected this career because it combines my interest in web
+          development with the importance of cybersecurity. Web applications
+          are widely used to manage information and services, making their
+          protection essential.
         </p>
+        <p>
+          This role involves identifying weaknesses, assessing application
+          risks, applying secure coding principles and recommending
+          improvements to protect data and users.
+        </p>
+        <h4>Relationship with Computer Network Security</h4>
+        <p>
+          Web application security is closely related to network security.
+          Applications communicate through networks and depend on secure
+          connections, servers and access controls. Knowledge of firewalls,
+          secure communication, authentication and network threats helps
+          protect applications from unauthorised access and attacks.
+        </p>
+      </div>
+
+      <div class="section-heading subsection-heading">
+        <p class="eyebrow">FUTURE OF THE INDUSTRY</p>
+        <h2>Future Prospects</h2>
+      </div>
+
+      <div class="two-grid">
+        <article class="card prospect-card">
+          <h3>Artificial Intelligence in Cybersecurity</h3>
+          <p>
+            Artificial intelligence can support security teams by analysing
+            large amounts of data, identifying unusual patterns and helping
+            detect potential threats more efficiently. Future specialists
+            will need to understand both AI capabilities and its limitations.
+          </p>
+        </article>
+        <article class="card prospect-card">
+          <h3>Zero Trust Security</h3>
+          <p>
+            Zero Trust follows the principle of verifying every access request
+            instead of automatically trusting users or devices. This approach
+            strengthens identity verification, access control and protection
+            of digital resources.
+          </p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
   <section class="section" id="skills">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">SELF-ASSESSMENT</p>
-        <h2>Skills &amp; Competency <span>Gaps</span></h2>
-        <p class="section-intro">
-          This assessment highlights the skills relevant to my chosen career,
-          my current learning progress and areas that I aim to improve.
-        </p>
+        <p class="eyebrow">03 · SELF-ASSESSMENT</p>
+        <h2>Skills & Competency Gaps</h2>
+        <p>Reviewing my current abilities and identifying areas for improvement.</p>
       </div>
 
-      <div class="table-scroll">
+      <div class="table-wrap card">
         <table>
           <thead>
             <tr>
               <th>Skill Area</th>
-              <th>Career Requirement</th>
               <th>Current Competency</th>
-              <th>Development Gap</th>
+              <th>Development Needed</th>
+              <th>Improvement Action</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>Programming</td>
-              <td>Ability to understand and develop application code.</td>
-              <td>Have basic programming experience through university assignments and projects.</td>
-              <td>Improve coding confidence, structure and secure programming practices.</td>
+              <td>Basic programming knowledge</td>
+              <td>Secure coding techniques</td>
+              <td>Practise coding and review secure programming principles.</td>
             </tr>
             <tr>
               <td>Web Development</td>
-              <td>Understanding of front-end and back-end web technologies.</td>
-              <td>Have experience developing basic web-based systems.</td>
-              <td>Strengthen application architecture and development skills.</td>
+              <td>Experience with web projects</td>
+              <td>Web application security testing</td>
+              <td>Build and test web applications in a safe learning environment.</td>
             </tr>
             <tr>
               <td>Networking</td>
-              <td>Understanding of network communication and security concepts.</td>
-              <td>Have learned fundamental networking and computer security topics.</td>
-              <td>Gain more practical experience in network security.</td>
+              <td>Understanding of networking fundamentals</td>
+              <td>Advanced network security knowledge</td>
+              <td>Study firewalls, protocols and network protection.</td>
             </tr>
             <tr>
-              <td>Cybersecurity</td>
-              <td>Knowledge of vulnerabilities, threats and security controls.</td>
-              <td>Have introductory knowledge from academic learning.</td>
-              <td>Study common web vulnerabilities and security testing methods.</td>
+              <td>Database</td>
+              <td>Basic database knowledge</td>
+              <td>Database protection and access control</td>
+              <td>Practise database security and input validation.</td>
             </tr>
             <tr>
               <td>Problem Solving</td>
-              <td>Ability to analyse problems and identify suitable solutions.</td>
-              <td>Practise problem-solving through assignments and group projects.</td>
-              <td>Improve analytical thinking through more challenging tasks.</td>
-            </tr>
-            <tr>
-              <td>Communication</td>
-              <td>Ability to explain technical information and work with others.</td>
-              <td>Developed through group assignments and university activities.</td>
-              <td>Build confidence in professional communication and presentations.</td>
+              <td>Academic and project experience</td>
+              <td>Structured vulnerability analysis</td>
+              <td>Work through practical security scenarios and case studies.</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div class="assessment-note">
-        <span class="note-icon">✦</span>
-        <p>
-          <strong>Self-assessment insight:</strong> My current knowledge provides
-          a foundation for this career path. However, I recognise the importance
-          of gaining more hands-on experience, especially in cybersecurity
-          testing, secure coding and practical web application protection.
-        </p>
+      <div class="two-grid skill-summary">
+        <article class="card">
+          <h3>Current Strengths</h3>
+          <ul class="check-list">
+            <li>Basic programming and web development</li>
+            <li>Teamwork and communication</li>
+            <li>Willingness to learn</li>
+            <li>Project participation and problem-solving</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Priority Areas to Improve</h3>
+          <ul class="check-list">
+            <li>Secure software development</li>
+            <li>Web vulnerability assessment</li>
+            <li>Network security tools</li>
+            <li>Professional cybersecurity knowledge</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- PERSONAL DEVELOPMENT PLAN -->
   <section class="section section-soft" id="development">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">LOOKING AHEAD</p>
-        <h2>Personal Development <span>Plan</span></h2>
-        <p class="section-intro">A step-by-step plan to strengthen my knowledge, practical abilities and professional readiness.</p>
+        <p class="eyebrow">04 · ACTION PLAN</p>
+        <h2>Career Development Plan</h2>
+        <p>A practical roadmap towards becoming a Web Application Security Specialist.</p>
       </div>
 
       <div class="timeline">
         <article class="timeline-item">
-          <div class="timeline-marker">01</div>
-          <div class="timeline-card">
-            <span class="timeline-date">SHORT TERM</span>
+          <div class="timeline-dot">01</div>
+          <div class="card timeline-card">
+            <span class="timeline-period">SHORT TERM · WHILE STUDYING</span>
             <h3>Strengthen Fundamentals</h3>
-            <p>Continue improving programming, web development, networking and computer security knowledge through coursework and independent learning.</p>
-            <span class="timeline-goal">Goal: Build a stronger technical foundation.</span>
+            <ul>
+              <li>Improve programming and web development skills.</li>
+              <li>Strengthen knowledge of computer networks and security.</li>
+              <li>Complete academic projects related to technology.</li>
+            </ul>
           </div>
         </article>
+
         <article class="timeline-item">
-          <div class="timeline-marker">02</div>
-          <div class="timeline-card">
-            <span class="timeline-date">MEDIUM TERM</span>
+          <div class="timeline-dot">02</div>
+          <div class="card timeline-card">
+            <span class="timeline-period">MEDIUM TERM · 1–2 YEARS</span>
             <h3>Gain Practical Experience</h3>
-            <p>Develop more web-based projects, practise secure coding and explore beginner-friendly cybersecurity labs and learning resources.</p>
-            <span class="timeline-goal">Goal: Apply theoretical knowledge in practical tasks.</span>
+            <ul>
+              <li>Participate in cybersecurity workshops and technical events.</li>
+              <li>Practise web security testing in authorised learning labs.</li>
+              <li>Build a portfolio of secure web development projects.</li>
+            </ul>
           </div>
         </article>
+
         <article class="timeline-item">
-          <div class="timeline-marker">03</div>
-          <div class="timeline-card">
-            <span class="timeline-date">LONG TERM</span>
-            <h3>Prepare for Professional Practice</h3>
-            <p>Seek relevant internship opportunities, improve my portfolio and learn from professionals in web development and application security.</p>
-            <span class="timeline-goal">Goal: Become ready for an entry-level role in the field.</span>
-          </div>
-        </article>
-        <article class="timeline-item">
-          <div class="timeline-marker">04</div>
-          <div class="timeline-card">
-            <span class="timeline-date">FUTURE GOAL</span>
-            <h3>Continuous Professional Growth</h3>
-            <p>Keep up with emerging security practices, expand technical knowledge and work towards relevant professional certifications when suitable.</p>
-            <span class="timeline-goal">Goal: Develop into a capable security professional.</span>
+          <div class="timeline-dot">03</div>
+          <div class="card timeline-card">
+            <span class="timeline-period">LONG TERM · 3–5 YEARS</span>
+            <h3>Build Professional Expertise</h3>
+            <ul>
+              <li>Gain industry experience through internship and employment.</li>
+              <li>Explore relevant professional cybersecurity certifications.</li>
+              <li>Develop expertise in application security assessment.</li>
+            </ul>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- REFLECTION -->
-  <section class="section reflection-section" id="reflection">
-    <div class="container">
-      <div class="section-heading">
-        <p class="eyebrow">MY LEARNING JOURNEY</p>
-        <h2>Personal <span>Reflection</span></h2>
-      </div>
-      <div class="reflection-content">
-        <span class="quote-mark">“</span>
-        <p>
-          Creating this e-portfolio has encouraged me to reflect on my learning
-          journey as a Computer Science student. Through my coursework,
-          assignments and project experiences, I have gained a better
-          understanding of the knowledge and skills needed in the technology
-          field. I have also realised that learning computer science is not
-          only about writing code, but also about solving problems, working
-          with others and understanding the responsibilities that come with
-          developing digital systems.
-        </p>
-        <p>
-          Choosing Web Application Security Specialist as my career aspiration
-          has motivated me to explore the importance of protecting web
-          applications and user information. I understand that I still have
-          areas to improve, particularly in practical security testing and
-          secure coding. However, I believe that consistent effort, continuous
-          learning and real project experience will help me move closer to
-          my goals. This portfolio represents my current progress and the
-          direction I hope to pursue in the future.
-        </p>
-        <div class="reflection-signature">Learning Today, Securing Tomorrow.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SUPPORTING EVIDENCE -->
   <section class="section" id="evidence">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">MY EXPERIENCE</p>
-        <h2>Supporting <span>Evidence</span></h2>
-        <p class="section-intro">Selected projects, activities and participation that reflect my learning and university experiences.</p>
+        <p class="eyebrow">05 · PORTFOLIO HIGHLIGHTS</p>
+        <h2>Supporting Evidence</h2>
+        <p>Selected projects, activities and achievements throughout my learning journey.</p>
       </div>
 
-      <h3 class="evidence-subtitle">Academic &amp; Technical Projects</h3>
-      <div class="evidence-grid">
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="iot-project.jpg" alt="Smart Study Planner IoT project">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">IoT PROJECT</span>
+      <h3 class="evidence-heading">Academic & Technical Projects</h3>
+      <div class="three-grid evidence-grid">
+        <article class="card evidence-card">
+          <img src="iot-project.jpg" alt="Smart Study Planner IoT project">
+          <div class="evidence-body">
             <h3>Smart Study Planner</h3>
-            <p>A study-support project involving progress tracking and focus monitoring using electronic components.</p>
+            <p>An IoT-based study assistance project designed to support study routines and progress monitoring.</p>
+            <span class="tag">IoT Project</span>
           </div>
         </article>
 
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="campus-system.jpg" alt="Campus Lost and Found system">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">WEB DEVELOPMENT</span>
-            <h3>Campus Lost &amp; Found</h3>
-            <p>A campus-based system concept designed to help users manage and report lost and found items.</p>
+        <article class="card evidence-card">
+          <img src="campus-system.jpg" alt="Campus system project">
+          <div class="evidence-body">
+            <h3>Campus Lost & Found</h3>
+            <p>A campus-based system concept to organise lost and found item information.</p>
+            <span class="tag">Web Development</span>
           </div>
         </article>
 
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="currency-converter.jpg" alt="Java currency converter project">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">JAVA PROJECT</span>
+        <article class="card evidence-card">
+          <img src="currency-converter.jpg" alt="Currency converter project">
+          <div class="evidence-body">
             <h3>Currency Converter</h3>
-            <p>A group project involving currency conversion, data processing and user input validation.</p>
+            <p>A Java-based project involving currency information retrieval, conversion and input validation.</p>
+            <span class="tag">Java Project</span>
           </div>
         </article>
       </div>
 
-      <h3 class="evidence-subtitle evidence-subtitle-spaced">University Activities &amp; Sports</h3>
-      <div class="evidence-grid">
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="robopro-team.jpg" alt="Ropobro team activity">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">UNIVERSITY ACTIVITY</span>
-            <h3>Ropobro Programme</h3>
-            <p>Served as a transportation committee member (AJK Pengangkutan), supporting programme coordination.</p>
+      <h3 class="evidence-heading">Co-curricular Activities</h3>
+      <div class="three-grid evidence-grid">
+        <article class="card evidence-card">
+          <img src="robopro-team.jpg" alt="RoboPro team activity">
+          <div class="evidence-body">
+            <h3>RoboPro</h3>
+            <p>Student involvement as a Transportation Committee Member.</p>
           </div>
         </article>
-
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="sukum.jpg" alt="SUKUM sports participation">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">SPORTS PARTICIPATION</span>
+        <article class="card evidence-card">
+          <img src="sukum.jpg" alt="SUKUM sports participation">
+          <div class="evidence-body">
             <h3>SUKUM</h3>
-            <p>Participation in university sports activities and experiences beyond academic learning.</p>
+            <p>Participation in university sports activities.</p>
           </div>
         </article>
-
-        <article class="evidence-card">
-          <div class="evidence-image">
-            <img src="tm-marathon.jpg" alt="Terengganu Marathon 2026">
-          </div>
-          <div class="evidence-details">
-            <span class="evidence-category">SPORTS PARTICIPATION</span>
+        <article class="card evidence-card">
+          <img src="tm-marathon.jpg" alt="Terengganu Marathon 2026">
+          <div class="evidence-body">
             <h3>Terengganu Marathon 2026</h3>
-            <p>A sports participation experience that encouraged discipline and personal commitment.</p>
+            <p>Participation in a sporting and community event.</p>
           </div>
         </article>
       </div>
 
-      <div class="certificate-card">
-        <div class="certificate-icon">✧</div>
-        <div class="certificate-text">
-          <span class="evidence-category">CERTIFICATE</span>
+      <div class="certificate-panel card">
+        <div>
+          <p class="eyebrow">CERTIFICATE</p>
           <h3>SUKIPT Certificate</h3>
-          <p>Supporting document for my participation in SUKIPT.</p>
+          <p>Supporting evidence of participation in SUKIPT.</p>
         </div>
-        <a class="btn btn-primary" href="certificate-sukipt.jpg" target="_blank" rel="noopener">View Certificate ↗</a>
+        <a class="button primary" href="certificate-sukipt.jpg" target="_blank" rel="noopener">View Certificate</a>
       </div>
     </div>
   </section>
 
-  <!-- REFERENCES -->
-  <section class="section section-soft" id="references">
+  <section class="section section-soft" id="reflection">
     <div class="container">
       <div class="section-heading">
-        <p class="eyebrow">FURTHER READING</p>
-        <h2>References</h2>
-        <p class="section-intro">Selected resources related to web application security and professional development.</p>
+        <p class="eyebrow">06 · PERSONAL REFLECTION</p>
+        <h2>My Learning Reflection</h2>
       </div>
-      <div class="reference-list">
-        <div class="reference-item">
-          <span>01</span>
-          <div>
-            <h3>OWASP Foundation</h3>
-            <p>Resources and guidance on web application security risks and secure development.</p>
-            <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener">OWASP Top 10 — Visit Website ↗</a>
-          </div>
-        </div>
-        <div class="reference-item">
-          <span>02</span>
-          <div>
-            <h3>National Institute of Standards and Technology (NIST)</h3>
-            <p>Cybersecurity Framework resources for understanding and managing cybersecurity risks.</p>
-            <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST Cybersecurity Framework — Visit Website ↗</a>
-          </div>
-        </div>
-        <div class="reference-item">
-          <span>03</span>
-          <div>
-            <h3>OWASP Web Security Testing Guide</h3>
-            <p>A practical guide to web application security testing concepts and techniques.</p>
-            <a href="https://owasp.org/www-project-web-security-testing-guide/" target="_blank" rel="noopener">Web Security Testing Guide — Visit Website ↗</a>
-          </div>
-        </div>
+      <article class="card reflection-card">
+        <p>
+          Throughout my Computer Science journey, I have gained valuable
+          knowledge and experiences that have helped me understand the
+          importance of technology in everyday life. Academic projects and
+          practical activities have improved my ability to solve problems,
+          work with others and approach technical tasks with greater confidence.
+        </p>
+        <p>
+          Exploring the field of network security has also made me more aware
+          of the risks that affect digital systems and the importance of
+          protecting information. I understand that becoming a Web Application
+          Security Specialist requires continuous learning, practical
+          experience and a strong foundation in both web development and
+          cybersecurity.
+        </p>
+        <p>
+          Moving forward, I aim to improve my technical skills, gain more
+          hands-on experience and prepare myself for the responsibilities
+          of working in the cybersecurity industry.
+        </p>
+        <p class="reflection-signature">Learning with purpose, growing with confidence.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section references" id="references">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">07 · SOURCES</p>
+        <h2>References</h2>
+        <p>Selected professional resources for further learning.</p>
+      </div>
+      <div class="card reference-list">
+        <p>OWASP Foundation. (n.d.). <em>OWASP Top 10: Web Application Security Risks.</em> <a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener">OWASP Top 10</a>.</p>
+        <p>National Institute of Standards and Technology. (n.d.). <em>Cybersecurity Framework.</em> <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST Cybersecurity Framework</a>.</p>
+        <p>Cybersecurity and Infrastructure Security Agency. (n.d.). <em>Zero Trust Maturity Model.</em> <a href="https://www.cisa.gov/zero-trust-maturity-model" target="_blank" rel="noopener">CISA Zero Trust</a>.</p>
+        <p>National Institute of Standards and Technology. (n.d.). <em>Artificial Intelligence Risk Management Framework.</em> <a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI RMF</a>.</p>
       </div>
     </div>
   </section>
@@ -507,13 +478,12 @@
 
 <footer class="footer">
   <div class="container footer-content">
-    <a href="#home" class="logo footer-logo">NA<span>.</span></a>
-    <p>Learning Today, Securing Tomorrow.</p>
-    <p class="copyright">© <span id="year"></span> Nur Ainaa Binti Mohd Ariff. All rights reserved.</p>
+    <a class="logo footer-logo" href="#home">NA<span>.</span></a>
+    <p>© <span id="year"></span> Nur Ainaa Binti Mohd Ariff · UniSZA E-Portfolio</p>
+    <a href="#home" class="back-top">Back to top ↑</a>
   </div>
 </footer>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 <script src="script.js"></script>
 </body>
 </html>
