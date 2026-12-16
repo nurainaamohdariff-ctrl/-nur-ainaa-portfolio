@@ -1,83 +1,72 @@
 
-document.addEventListener("DOMContentLoaded", function () {
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navbar = document.querySelector(".navbar");
-    const navLinks = document.querySelectorAll(".navbar a");
-    const backToTop = document.getElementById("backToTop");
+document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+  const backToTop = document.getElementById("backToTop");
+  const year = document.getElementById("year");
 
-    // Mobile navigation menu
-    if (menuToggle && navbar) {
-        menuToggle.addEventListener("click", function () {
-            navbar.classList.toggle("open");
+  // Automatic copyright year
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
 
-            const isOpen = navbar.classList.contains("open");
-            menuToggle.setAttribute("aria-expanded", isOpen);
-            menuToggle.innerHTML = isOpen ? "&times;" : "&#9776;";
-        });
-    }
-
-    // Close menu after clicking a navigation link
-    navLinks.forEach(function (link) {
-        link.addEventListener("click", function () {
-            if (navbar) {
-                navbar.classList.remove("open");
-            }
-
-            if (menuToggle) {
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.innerHTML = "&#9776;";
-            }
-        });
+  // Mobile navigation
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
     });
 
-    // Back to top button
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+      });
+    });
+  }
+
+  // Back to top button
+  window.addEventListener("scroll", () => {
     if (backToTop) {
-        window.addEventListener("scroll", function () {
-            if (window.scrollY > 400) {
-                backToTop.classList.add("show");
-            } else {
-                backToTop.classList.remove("show");
-            }
-        });
-
-        backToTop.addEventListener("click", function () {
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
-        });
+      backToTop.classList.toggle("visible", window.scrollY > 400);
     }
+  });
 
-    // Highlight active navigation section
-    const sections = document.querySelectorAll("section[id]");
+  if (backToTop) {
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  }
 
-    function updateActiveLink() {
-        let currentSection = "";
+  // Highlight the current navigation section
+  const sections = document.querySelectorAll("main section[id]");
+  const navigationLinks = document.querySelectorAll(".nav-links a");
 
-        sections.forEach(function (section) {
-            const sectionTop = section.offsetTop - 150;
-
-            if (window.scrollY >= sectionTop) {
-                currentSection = section.getAttribute("id");
-            }
-        });
-
-        navLinks.forEach(function (link) {
-            link.classList.remove("active");
-
-            if (link.getAttribute("href") === "#" + currentSection) {
-                link.classList.add("active");
-            }
-        });
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navigationLinks.forEach((link) => {
+            link.classList.toggle(
+              "active",
+              link.getAttribute("href") === `#${entry.target.id}`
+            );
+          });
+        }
+      });
+    },
+    {
+      rootMargin: "-30% 0px -60% 0px"
     }
+  );
 
-    window.addEventListener("scroll", updateActiveLink);
-    updateActiveLink();
-
-    // Update footer year automatically
-    const yearElement = document.getElementById("currentYear");
-
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-    }
+  sections.forEach((section) => observer.observe(section));
 });
