@@ -200,3 +200,269 @@ button{font:inherit}
  .certificate-card{flex-direction:column}.certificate-image{width:100%;max-width:260px}
  .career-top{align-items:flex-start;flex-direction:column}
 }
+
+/* ==========================================
+   PROFESSIONAL NAVY & IVORY THEME
+   Overrides for the existing portfolio HTML
+========================================== */
+
+:root {
+    --maroon: #172B4D;
+    --maroon-dark: #101D33;
+    --pink: #648B98;
+    --pink-light: #E8EFF1;
+    --ivory: #F5F7FA;
+    --white: #FFFFFF;
+    --text: #263445;
+    --muted: #687586;
+    --border: #DCE3E9;
+    --shadow: 0 14px 38px rgba(23, 43, 77, 0.09);
+}
+
+/* General appearance */
+body {
+    background: #F5F7FA;
+    color: #263445;
+    font-family: "DM Sans", sans-serif;
+}
+
+.header {
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid #DCE3E9;
+}
+
+.brand,
+.footer-brand {
+    color: #172B4D;
+}
+
+.brand span,
+.footer-brand span {
+    color: #648B98;
+}
+
+.navbar a {
+    color: #263B55;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background: #172B4D;
+    color: #FFFFFF;
+    box-shadow: 0 5px 15px rgba(23, 43, 77, 0.14);
+}
+
+/* Sections and headings */
+.section-light {
+    background: #EDF1F5;
+}
+
+.eyebrow,
+.small-label,
+.career-index,
+.image-caption span,
+.info-card span {
+    color: #527B89;
+}
+
+.hero h1,
+.section-heading h2,
+.about-intro h3,
+.strength-heading h3,
+.career-card h3,
+.requirement-card h3 {
+    color: #172B4D;
+}
+
+.hero h1 span,
+.section-heading h2 span {
+    color: #648B98;
+}
+
+.hero-description,
+.about-intro p,
+.section-heading p {
+    color: #687586;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #172B4D;
+    border-color: #172B4D;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background: #648B98;
+    border-color: #648B98;
+}
+
+.btn-outline {
+    color: #172B4D;
+    border-color: #172B4D;
+}
+
+.btn-outline:hover {
+    background: #E8EFF1;
+}
+
+/* Hero profile */
+.image-frame {
+    background: #FFFFFF;
+    border: 1px solid #DCE3E9;
+    box-shadow: 18px 18px 0 #E8EFF1;
+}
+
+.image-caption strong {
+    color: #172B4D;
+}
+
+/* Cards */
+.info-card,
+.strength-card,
+.career-card,
+.requirement-card,
+.evidence-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE3E9;
+    border-radius: 12px;
+    box-shadow: 0 7px 24px rgba(23, 43, 77, 0.045);
+}
+
+.info-card {
+    border-left: 4px solid #648B98;
+}
+
+.info-card strong,
+.strength-card h4 {
+    color: #172B4D;
+}
+
+.strength-number {
+    color: #648B98;
+}
+
+.featured-career {
+    border: 2px solid #648B98;
+    background: #F8FBFC;
+}
+
+.career-tags span {
+    background: #E8EFF1;
+    color: #294D5B;
+    border-radius: 5px;
+}
+
+.selected-career {
+    background: #172B4D;
+    border-radius: 12px;
+}
+
+.selected-career .eyebrow {
+    color: #A9C4CC;
+}
+
+/* Career requirements */
+.requirement-icon {
+    background: #E8EFF1;
+    color: #172B4D;
+    border-radius: 9px;
+}
+
+/* Assessment table */
+.table-wrap {
+    border: 1px solid #DCE3E9;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+.assessment-table th {
+    background: #172B4D;
+    color: #FFFFFF;
+    border: 1px solid #DCE3E9;
+}
+
+.assessment-table td {
+    border: 1px solid #DCE3E9;
+    color: #526174;
+}
+
+.assessment-table tbody tr:nth-child(even) {
+    background: #F2F5F8;
+}
+
+/* Development plan */
+.timeline-card,
+.plan-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE3E9;
+    border-radius: 12px;
+    box-shadow: 0 7px 24px rgba(23, 43, 77, 0.05);
+}
+
+.timeline-card h3,
+.plan-card h3 {
+    color: #172B4D;
+}
+
+/* Supporting evidence */
+.evidence-image {
+    background: #E8EFF1;
+}
+
+.evidence-card:hover,
+.career-card:hover,
+.strength-card:hover,
+.requirement-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(23, 43, 77, 0.11);
+}
+
+.evidence-category {
+    color: #527B89;
+}
+
+/* Reflection and footer */
+.reflection-signoff {
+    border-left-color: #8EADB7;
+}
+
+.footer {
+    background: #101D33;
+}
+
+#backToTop {
+    background: #527B89;
+}
+
+#backToTop:hover {
+    background: #172B4D;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero {
+        gap: 40px;
+    }
+
+    .navbar {
+        gap: 5px;
+    }
+}
+
+@media (max-width: 520px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .image-frame img {
+        height: 350px;
+    }
+}
