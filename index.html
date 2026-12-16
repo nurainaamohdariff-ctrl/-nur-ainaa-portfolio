@@ -4,1063 +4,1141 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Nur Ainaa's Computer Science Portfolio">
-<title>Nur Ainaa | Personal Portfolio</title>
+<meta name="description" content="Nur Ainaa's Computer Science and Network Security E-Portfolio">
+<title>Nur Ainaa | Professional E-Portfolio</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --plum:#653b50;
-  --dark:#422538;
-  --rose:#b8798e;
-  --light-rose:#f1e1e6;
-  --cream:#fbf8f5;
-  --white:#fff;
-  --ink:#302832;
-  --muted:#746c73;
-  --border:#eadfe3;
-  --shadow:0 12px 35px rgba(66,37,56,.08);
+  --wine: #713E52;
+  --wine-dark: #4D2939;
+  --rose: #C58F9E;
+  --rose-light: #F0E0E4;
+  --ivory: #FBF8F3;
+  --cream: #F4EDE5;
+  --gold: #B99A70;
+  --ink: #352C31;
+  --muted: #766D71;
+  --line: #E9DDE0;
+  --white: #FFFFFF;
+  --shadow: 0 15px 40px rgba(77,41,57,.08);
 }
 
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-  scroll-behavior:smooth;
-  scroll-padding-top:85px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
-  font-family:"DM Sans",sans-serif;
-  color:var(--ink);
-  background:var(--cream);
-  line-height:1.7;
+  font-family: "DM Sans", sans-serif;
+  background: var(--ivory);
+  color: var(--ink);
+  line-height: 1.75;
 }
 
 a {
-  text-decoration:none;
-  color:inherit;
+  text-decoration: none;
+  color: inherit;
 }
 
 img {
-  max-width:100%;
-  display:block;
+  max-width: 100%;
+  display: block;
 }
 
 .container {
-  width:min(1160px,90%);
-  margin:auto;
+  width: min(1160px, 90%);
+  margin: auto;
 }
 
 section {
-  padding:90px 0;
+  padding: 95px 0;
 }
 
-.light-section {
-  background:#f5edf0;
+.soft-bg {
+  background: var(--cream);
 }
 
 /* NAVIGATION */
 
 header {
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(251,248,245,.97);
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(251,248,243,.96);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--line);
 }
 
 .navbar {
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
 }
 
 .logo {
-  font-family:"Playfair Display",serif;
-  font-size:30px;
-  font-weight:700;
-  color:var(--plum);
+  font-family: "Playfair Display", serif;
+  font-size: 31px;
+  font-weight: 700;
+  color: var(--wine);
+  letter-spacing: -1px;
 }
 
 .logo span {
-  color:var(--rose);
+  color: var(--gold);
 }
 
 .nav-links {
-  display:flex;
-  align-items:center;
-  gap:20px;
-  list-style:none;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  list-style: none;
 }
 
 .nav-links a {
-  color:var(--muted);
-  font-size:12px;
-  font-weight:700;
-  transition:.2s;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  transition: .25s;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-  color:var(--rose);
+  color: var(--wine);
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 5px;
 }
 
 .menu-toggle {
-  display:none;
-  background:none;
-  border:0;
-  font-size:27px;
-  color:var(--plum);
-  cursor:pointer;
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--wine);
+  font-size: 27px;
+  cursor: pointer;
+}
+
+/* GENERAL HEADINGS */
+
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 10px;
+  font-weight: 700;
+  margin-bottom: 13px;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  font-family: "Playfair Display", serif;
+  color: var(--wine-dark);
+  font-size: clamp(35px, 5vw, 47px);
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.section-heading h2 span {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.section-heading > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* HOME */
 
 .hero {
-  min-height:650px;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
   background:
-    radial-gradient(circle at 85% 20%,#f0dce3,transparent 30%),
-    var(--cream);
+    radial-gradient(circle at 90% 15%, rgba(197,143,158,.17), transparent 28%),
+    var(--ivory);
 }
 
 .hero-grid {
-  display:grid;
-  grid-template-columns:1.15fr .85fr;
-  align-items:center;
-  gap:65px;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 65px;
 }
 
-.eyebrow {
-  color:var(--rose);
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:2.5px;
-  text-transform:uppercase;
-  margin-bottom:14px;
+.hero-small {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
 }
 
-.hero-intro {
-  font-size:21px;
-  color:var(--muted);
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  color: var(--wine-dark);
+  font-size: clamp(62px, 7vw, 91px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 15px 0;
+  overflow-wrap: normal;
 }
 
-.hero-name {
-  font-family:"Playfair Display",serif;
-  font-size:clamp(62px,7.5vw,94px);
-  line-height:1.2;
-  letter-spacing:-1.5px;
-  color:var(--dark);
-  margin:4px 0 16px;
-  width:100%;
-  max-width:100%;
-  overflow:visible;
-  overflow-wrap:normal;
-  word-break:normal;
-}
-
-.hero-name span {
-  color:var(--rose);
+.hero h1 span {
+  color: var(--rose);
+  display: block;
+  font-style: italic;
 }
 
 .hero-role {
-  font-size:clamp(18px,2vw,23px);
-  color:var(--plum);
-  line-height:1.4;
-  margin-bottom:18px;
+  font-size: 19px;
+  color: var(--wine);
+  font-weight: 600;
+  margin-bottom: 18px;
 }
 
 .hero-description {
-  max-width:570px;
-  font-size:14px;
-  color:var(--muted);
-  line-height:1.9;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 14px;
 }
 
-.hero-buttons {
-  display:flex;
-  flex-wrap:wrap;
-  gap:13px;
-  margin-top:28px;
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
 }
 
 .btn {
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  padding:13px 23px;
-  min-height:47px;
-  border-radius:7px;
-  font-size:13px;
-  font-weight:700;
-  transition:.25s;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .25s;
 }
 
 .btn-primary {
-  color:white;
-  background:var(--plum);
-  border:1px solid var(--plum);
+  background: var(--wine);
+  color: white;
+  border: 1px solid var(--wine);
 }
 
 .btn-primary:hover {
-  background:var(--dark);
-  transform:translateY(-2px);
+  background: var(--wine-dark);
+  transform: translateY(-3px);
 }
 
 .btn-outline {
-  color:var(--plum);
-  border:1px solid var(--rose);
+  color: var(--wine);
+  border: 1px solid var(--gold);
 }
 
 .btn-outline:hover {
-  background:var(--light-rose);
+  background: var(--rose-light);
 }
 
-.hero-tagline {
-  margin-top:25px;
-  font-family:"Playfair Display",serif;
-  font-style:italic;
-  font-size:17px;
-  color:var(--rose);
+.hero-motto {
+  margin-top: 28px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 17px;
+  color: var(--gold);
 }
 
-.hero-visual {
-  position:relative;
-  width:100%;
-  max-width:380px;
-  margin:auto;
-  padding:12px;
+.hero-photo-wrap {
+  position: relative;
+  max-width: 390px;
+  width: 100%;
+  margin: auto;
+  padding: 13px;
 }
 
-.portrait-frame {
-  height:455px;
-  overflow:hidden;
-  border-radius:190px 190px 18px 18px;
-  background:var(--light-rose);
-  box-shadow:var(--shadow);
+.hero-photo {
+  height: 465px;
+  border-radius: 200px 200px 12px 12px;
+  overflow: hidden;
+  background: var(--rose-light);
+  box-shadow: var(--shadow);
 }
 
-.profile-image {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:center;
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 
-.portrait-label {
-  position:absolute;
-  z-index:2;
-  left:50%;
-  bottom:35px;
-  transform:translateX(-50%) rotate(-2deg);
-  width:max-content;
-  max-width:calc(100% - 18px);
-  padding:13px 18px;
-  border-radius:10px;
-  background:var(--plum);
-  color:white;
-  text-align:center;
-  box-shadow:var(--shadow);
+.photo-caption {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: max-content;
+  max-width: calc(100% - 15px);
+  padding: 14px 20px;
+  background: var(--wine);
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  box-shadow: var(--shadow);
 }
 
-.portrait-label strong {
-  display:block;
-  font-size:13px;
-  line-height:1.5;
-  overflow-wrap:anywhere;
+.photo-caption strong {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
-.portrait-label span {
-  display:block;
-  font-size:11px;
+.photo-caption span {
+  display: block;
+  font-size: 10px;
+  color: #F2DDE3;
 }
 
-.decor {
-  position:absolute;
-  border:1px solid var(--rose);
-  border-radius:50%;
-  pointer-events:none;
-}
-
-.decor-one {
-  width:110px;
-  height:110px;
-  top:-15px;
-  right:-15px;
-}
-
-.decor-two {
-  width:70px;
-  height:70px;
-  bottom:5px;
-  left:-18px;
-}
-
-/* SECTION HEADINGS */
-
-.section-heading {
-  text-align:center;
-  max-width:700px;
-  margin:0 auto 50px;
-}
-
-.section-heading h2,
-.reflection h2 {
-  font-family:"Playfair Display",serif;
-  font-size:clamp(34px,5vw,45px);
-  color:var(--dark);
-  line-height:1.3;
-  margin-bottom:13px;
-}
-
-.section-heading h2 span,
-.reflection h2 span {
-  color:var(--rose);
-}
-
-.section-heading > p:last-child {
-  color:var(--muted);
-  font-size:14px;
+.photo-decoration {
+  position: absolute;
+  width: 105px;
+  height: 105px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  right: -12px;
+  top: -12px;
+  z-index: -1;
 }
 
 /* ABOUT */
 
 .about-grid {
-  display:grid;
-  grid-template-columns:1fr .9fr;
-  gap:50px;
-  align-items:start;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 55px;
+  align-items: start;
 }
 
-.about-text h3,
+.about-story h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--wine);
+  margin-bottom: 20px;
+}
+
+.about-story p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 17px;
+}
+
+.about-story strong {
+  color: var(--wine);
+}
+
+.about-quote {
+  margin-top: 25px;
+  padding: 22px;
+  background: var(--rose-light);
+  border-left: 4px solid var(--gold);
+  color: var(--wine);
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 17px;
+}
+
+.about-cards {
+  display: grid;
+  gap: 14px;
+}
+
+.about-card {
+  display: flex;
+  gap: 17px;
+  align-items: flex-start;
+  padding: 21px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  transition: .25s;
+}
+
+.about-card:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow);
+}
+
+.about-icon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: var(--rose-light);
+  border-radius: 50%;
+  font-size: 19px;
+}
+
+.about-card h4 {
+  font-size: 13px;
+  color: var(--wine);
+  margin-bottom: 4px;
+}
+
+.about-card p {
+  font-size: 11px;
+  color: var(--muted);
+}
+
 .subheading {
-  color:var(--plum);
-  font-family:"Playfair Display",serif;
-  font-size:25px;
-  margin-bottom:17px;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  color: var(--wine);
+  font-weight: 500;
+  margin-bottom: 25px;
 }
 
-.about-text p {
-  font-size:14px;
-  color:var(--muted);
-  margin-bottom:15px;
+.experience-section {
+  margin-top: 70px;
 }
 
-.about-details {
-  display:grid;
-  gap:13px;
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 17px;
 }
 
-.detail-card {
-  display:flex;
-  gap:15px;
-  padding:18px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
+.experience-card {
+  padding: 23px;
+  background: white;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--rose);
+  border-radius: 5px;
 }
 
-.detail-icon {
-  font-size:24px;
+.experience-card h4 {
+  color: var(--wine);
+  font-size: 13px;
+  margin-bottom: 9px;
 }
 
-.detail-card h4 {
-  font-size:14px;
-  color:var(--plum);
-}
-
-.detail-card p {
-  font-size:12px;
-  color:var(--muted);
-}
-
-.experience-block {
-  margin-top:60px;
-}
-
-.info-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
-}
-
-.info-card {
-  padding:22px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
-  transition:.2s;
-}
-
-.info-card:hover {
-  transform:translateY(-4px);
-}
-
-.info-card h4 {
-  color:var(--plum);
-  font-size:14px;
-  margin-bottom:8px;
-}
-
-.info-card p {
-  color:var(--muted);
-  font-size:12px;
+.experience-card p {
+  font-size: 11px;
+  color: var(--muted);
 }
 
 /* CAREER */
 
 .career-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
 }
 
 .career-card {
-  padding:28px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:white;
-  box-shadow:var(--shadow);
+  padding: 30px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  transition: .25s;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
 }
 
 .career-number {
-  color:var(--rose);
-  font-family:"Playfair Display",serif;
-  font-size:35px;
-  margin-bottom:12px;
+  font-family: "Playfair Display", serif;
+  color: var(--gold);
+  font-size: 36px;
 }
 
 .career-card h3 {
-  font-family:"Playfair Display",serif;
-  color:var(--plum);
-  font-size:21px;
-  line-height:1.4;
-  margin-bottom:12px;
+  font-family: "Playfair Display", serif;
+  color: var(--wine);
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 13px 0;
 }
 
 .career-card p {
-  color:var(--muted);
-  font-size:13px;
+  font-size: 12px;
+  color: var(--muted);
 }
 
-.career-featured {
-  background:var(--plum);
-  border-color:var(--plum);
+.career-selected {
+  background: var(--wine);
+  border-color: var(--wine);
 }
 
-.career-featured h3,
-.career-featured p {
-  color:white;
+.career-selected h3,
+.career-selected p {
+  color: white;
 }
 
-.career-featured .career-number {
-  color:#f3c8d7;
+.career-selected .career-number {
+  color: #E9C7D1;
 }
 
-.career-tag {
-  display:inline-block;
-  color:#f3c8d7;
-  font-size:10px;
-  letter-spacing:1px;
-  font-weight:700;
-  margin-bottom:10px;
+.selected-label {
+  display: inline-block;
+  color: #F0D5DE;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
 }
 
 .career-focus {
-  display:grid;
-  grid-template-columns:.8fr 1.2fr;
-  gap:30px;
-  align-items:center;
-  margin-top:45px;
-  padding:30px;
-  border-radius:12px;
-  background:var(--light-rose);
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 30px;
+  align-items: center;
+  margin-top: 45px;
+  padding: 34px;
+  background: var(--rose-light);
+  border-radius: 8px;
 }
 
 .career-focus h3 {
-  color:var(--plum);
-  font-family:"Playfair Display",serif;
-  font-size:25px;
+  font-family: "Playfair Display", serif;
+  color: var(--wine);
+  font-size: 26px;
 }
 
 .career-focus p {
-  color:var(--muted);
-  font-size:14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.requirements {
+  margin-top: 55px;
 }
 
 .requirement-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:15px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
 }
 
-.requirement-grid > div {
-  padding:20px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
+.requirement-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 7px;
 }
 
-.requirement-grid span {
-  color:var(--rose);
-  font-weight:700;
+.requirement-card span {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
 }
 
-.requirement-grid h4 {
-  color:var(--plum);
-  font-size:14px;
-  margin:8px 0;
+.requirement-card h4 {
+  color: var(--wine);
+  font-size: 13px;
+  margin: 8px 0;
 }
 
-.requirement-grid p {
-  color:var(--muted);
-  font-size:12px;
+.requirement-card p {
+  color: var(--muted);
+  font-size: 11px;
 }
 
-/* FUTURE DEVELOPMENTS */
+/* FUTURE TRENDS */
 
 .trend-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:18px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
 }
 
 .trend-card {
-  padding:24px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:white;
-  transition:.2s;
+  padding: 25px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  transition: .25s;
 }
 
 .trend-card:hover {
-  transform:translateY(-4px);
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
 }
 
 .trend-icon {
-  font-size:29px;
+  font-size: 28px;
 }
 
 .trend-card h3 {
-  font-family:"Playfair Display",serif;
-  color:var(--plum);
-  font-size:19px;
-  line-height:1.4;
-  margin:13px 0 9px;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  color: var(--wine);
+  margin: 14px 0 9px;
+  line-height: 1.4;
 }
 
 .trend-card p {
-  color:var(--muted);
-  font-size:12px;
+  font-size: 11px;
+  color: var(--muted);
 }
 
 /* SELF ASSESSMENT */
 
-.table-wrap {
-  overflow-x:auto;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:white;
-  box-shadow:var(--shadow);
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
 }
 
 .assessment-table {
-  width:100%;
-  min-width:850px;
-  border-collapse:collapse;
-  text-align:center;
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  text-align: center;
 }
 
 .assessment-table th {
-  padding:17px 12px;
-  background:var(--plum);
-  color:white;
-  font-size:12px;
-  border:1px solid #795267;
+  background: var(--wine);
+  color: white;
+  padding: 17px 12px;
+  font-size: 11px;
+  border: 1px solid #87576C;
 }
 
 .assessment-table td {
-  padding:17px 12px;
-  border:1px solid var(--border);
-  color:var(--muted);
-  font-size:12px;
+  padding: 16px 12px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
 }
 
 .assessment-table td:first-child {
-  color:var(--plum);
-  font-weight:700;
+  font-weight: 700;
+  color: var(--wine);
 }
 
 .table-note {
-  margin-top:14px;
-  color:var(--muted);
-  font-size:12px;
-  font-style:italic;
+  margin-top: 15px;
+  font-size: 11px;
+  color: var(--muted);
+  font-style: italic;
 }
 
 /* DEVELOPMENT PLAN */
 
 .timeline {
-  max-width:780px;
-  margin:auto;
+  max-width: 800px;
+  margin: auto;
 }
 
 .timeline-item {
-  display:grid;
-  grid-template-columns:55px 1fr;
-  gap:20px;
-  align-items:start;
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 22px;
+  align-items: start;
 }
 
-.timeline-marker {
-  width:48px;
-  height:48px;
-  border-radius:50%;
-  background:var(--plum);
-  color:white;
-  display:grid;
-  place-items:center;
-  font-size:13px;
-  font-weight:700;
-  box-shadow:0 0 0 6px #ead7df;
+.timeline-number {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: var(--wine);
+  border: 4px solid var(--rose-light);
+  font-size: 12px;
+  font-weight: 700;
 }
 
-.timeline-card {
-  padding:25px 28px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:12px;
-  box-shadow:var(--shadow);
+.timeline-content {
+  padding: 25px 28px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
 }
 
 .timeline-period {
-  color:var(--rose);
-  font-size:11px;
-  font-weight:700;
-  letter-spacing:1px;
-  text-transform:uppercase;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
-.timeline-card h3 {
-  color:var(--plum);
-  font-family:"Playfair Display",serif;
-  font-size:22px;
-  margin:8px 0 12px;
+.timeline-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  color: var(--wine);
+  margin: 8px 0 12px;
 }
 
-.timeline-card ul {
-  padding-left:20px;
-  color:var(--muted);
-  font-size:13px;
+.timeline-content ul {
+  padding-left: 19px;
+  color: var(--muted);
+  font-size: 12px;
 }
 
-.timeline-card li {
-  margin:5px 0;
+.timeline-content li {
+  margin: 5px 0;
 }
 
 .timeline-arrow {
-  margin:12px 0 12px 16px;
-  color:var(--rose);
-  font-size:28px;
-  font-weight:700;
+  margin: 8px 0 8px 14px;
+  color: var(--gold);
+  font-size: 27px;
 }
 
 /* REFLECTION */
 
-.reflection {
-  padding:48px;
-  background:var(--plum);
-  border-radius:15px;
-  color:white;
+.reflection-box {
+  background: var(--wine-dark);
+  color: white;
+  padding: 55px;
+  border-radius: 9px;
+  position: relative;
+  overflow: hidden;
 }
 
-.reflection .eyebrow {
-  color:#e9b9cb;
+.reflection-box:after {
+  content: "“";
+  position: absolute;
+  right: 30px;
+  top: -65px;
+  color: rgba(255,255,255,.08);
+  font-family: "Playfair Display", serif;
+  font-size: 230px;
 }
 
-.reflection h2 {
-  color:white;
+.reflection-box .eyebrow {
+  color: #DDB9C4;
 }
 
-.reflection h2 span {
-  color:#e9b9cb;
+.reflection-box h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 39px;
+  font-weight: 500;
+  margin-bottom: 22px;
+  position: relative;
+  z-index: 1;
 }
 
-.reflection p {
-  color:#f4eaf0;
-  font-size:14px;
-  margin-top:15px;
+.reflection-box p {
+  font-size: 13px;
+  color: #F3E9ED;
+  margin-top: 15px;
+  max-width: 850px;
+  position: relative;
+  z-index: 1;
 }
 
 /* EVIDENCE */
 
 .evidence-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:22px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
 }
 
 .evidence-card {
-  overflow:hidden;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:white;
-  box-shadow:var(--shadow);
-  transition:.2s;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .25s;
 }
 
 .evidence-card:hover {
-  transform:translateY(-4px);
+  transform: translateY(-5px);
 }
 
-.evidence-card img {
-  width:100%;
-  height:225px;
-  object-fit:cover;
-  background:var(--light-rose);
+.evidence-image {
+  height: 220px;
+  background: var(--rose-light);
+  overflow: hidden;
+}
+
+.evidence-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.evidence-card:hover .evidence-image img {
+  transform: scale(1.04);
 }
 
 .evidence-content {
-  padding:21px;
+  padding: 22px;
 }
 
 .evidence-type {
-  color:var(--rose);
-  font-size:10px;
-  font-weight:700;
-  letter-spacing:1px;
-  text-transform:uppercase;
+  color: var(--gold);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .evidence-content h3 {
-  color:var(--plum);
-  font-family:"Playfair Display",serif;
-  font-size:20px;
-  margin:7px 0;
+  color: var(--wine);
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  margin: 7px 0;
 }
 
 .evidence-content p {
-  color:var(--muted);
-  font-size:12px;
+  color: var(--muted);
+  font-size: 11px;
 }
 
-.certificate-section {
-  display:grid;
-  grid-template-columns:.8fr 1.2fr;
-  gap:40px;
-  align-items:center;
-  margin-top:55px;
-  padding:32px;
-  background:white;
-  border:1px solid var(--border);
-  border-radius:14px;
+/* CERTIFICATE */
+
+.certificate-box {
+  margin-top: 55px;
+  padding: 32px;
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 35px;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
 }
 
-.certificate-text h3 {
-  color:var(--plum);
-  font-family:"Playfair Display",serif;
-  font-size:27px;
-  margin-bottom:12px;
+.certificate-info h3 {
+  font-family: "Playfair Display", serif;
+  color: var(--wine);
+  font-size: 27px;
+  margin-bottom: 12px;
 }
 
-.certificate-text p:not(.eyebrow) {
-  color:var(--muted);
-  font-size:13px;
-  margin-bottom:20px;
+.certificate-info p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 20px;
 }
 
-.certificate-image-link {
-  padding:10px;
-  display:block;
-  border:1px solid var(--border);
-  border-radius:8px;
-  background:var(--cream);
+.certificate-image {
+  padding: 10px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 5px;
 }
 
-.certificate-image-link img {
-  width:100%;
-  max-height:380px;
-  object-fit:contain;
+.certificate-image img {
+  width: 100%;
+  max-height: 390px;
+  object-fit: contain;
 }
 
 /* REFERENCES */
 
 .references-list {
-  max-width:850px;
-  margin:auto;
+  max-width: 850px;
+  margin: auto;
 }
 
-.reference-item {
-  display:flex;
-  gap:22px;
-  padding:22px 0;
-  border-bottom:1px solid var(--border);
+.reference {
+  display: flex;
+  gap: 22px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 .reference-number {
-  color:var(--rose);
-  font-family:"Playfair Display",serif;
-  font-size:27px;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  color: var(--gold);
 }
 
-.reference-item h3 {
-  color:var(--plum);
-  font-size:16px;
-  margin-bottom:5px;
+.reference h3 {
+  color: var(--wine);
+  font-size: 14px;
+  margin-bottom: 6px;
 }
 
-.reference-item p {
-  color:var(--muted);
-  font-size:13px;
-  margin-bottom:7px;
+.reference p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 8px;
 }
 
-.reference-item a {
-  color:var(--rose);
-  font-size:12px;
-  font-weight:700;
+.reference a {
+  color: var(--rose);
+  font-size: 11px;
+  font-weight: 700;
 }
 
 /* FOOTER */
 
 footer {
-  padding:45px 0;
-  background:var(--dark);
-  color:white;
-  text-align:center;
+  background: var(--wine-dark);
+  color: white;
+  padding: 45px 0;
+  text-align: center;
 }
 
 .footer-logo {
-  color:white;
-  display:inline-block;
-  margin-bottom:10px;
+  color: white;
+  display: inline-block;
+  margin-bottom: 10px;
 }
 
 .footer-logo span {
-  color:#e9b9cb;
+  color: var(--gold);
 }
 
 footer p {
-  font-size:13px;
+  font-size: 12px;
 }
 
-.footer-small,
-.copyright {
-  color:#d9c7d0;
-  font-size:11px;
-  margin-top:7px;
+.footer-tagline {
+  color: #E2C7D0;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  margin-top: 6px;
+}
+
+.footer-copy {
+  color: #CBB8C0;
+  font-size: 10px;
+  margin-top: 14px;
 }
 
 /* BACK TO TOP */
 
-.back-to-top {
-  position:fixed;
-  right:22px;
-  bottom:22px;
-  width:43px;
-  height:43px;
-  border:0;
-  border-radius:50%;
-  background:var(--plum);
-  color:white;
-  font-size:23px;
-  cursor:pointer;
-  opacity:0;
-  visibility:hidden;
-  transition:.25s;
-  z-index:500;
+.back-top {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  background: var(--wine);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: .25s;
+  z-index: 500;
 }
 
-.back-to-top.visible {
-  opacity:1;
-  visibility:visible;
+.back-top.show {
+  opacity: 1;
+  visibility: visible;
 }
 
-/* TABLET */
+/* RESPONSIVE */
 
 @media(max-width:1050px) {
   .nav-links {
-    gap:12px;
+    gap: 11px;
   }
 
   .nav-links a {
-    font-size:10px;
+    font-size: 9px;
   }
 
-  .hero-grid {
-    gap:35px;
-  }
-
-  .info-grid,
+  .experience-grid,
   .requirement-grid,
   .trend-grid {
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns: repeat(2,1fr);
   }
 }
 
-/* MOBILE NAVIGATION */
-
 @media(max-width:800px) {
   section {
-    padding:70px 0;
+    padding: 75px 0;
   }
 
   .menu-toggle {
-    display:block;
+    display: block;
   }
 
   .nav-links {
-    display:none;
-    position:absolute;
-    top:76px;
-    left:0;
-    right:0;
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-    padding:12px 5%;
-    background:var(--cream);
-    border-bottom:1px solid var(--border);
+    display: none;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    right: 0;
+    padding: 15px 5%;
+    background: var(--ivory);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
   }
 
   .nav-links.open {
-    display:flex;
+    display: flex;
   }
 
   .nav-links a {
-    display:block;
-    padding:11px 0;
-    font-size:13px;
+    display: block;
+    padding: 10px 0;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 65px 0;
   }
 
   .hero-grid {
-    grid-template-columns:1fr;
-    text-align:center;
-    gap:40px;
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 45px;
   }
 
   .hero-description {
-    margin:auto;
+    margin: auto;
   }
 
-  .hero-buttons {
-    justify-content:center;
+  .hero-actions {
+    justify-content: center;
   }
 
-  .hero-visual {
-    max-width:330px;
+  .hero-photo-wrap {
+    max-width: 330px;
   }
 
   .about-grid,
   .career-focus,
-  .certificate-section {
-    grid-template-columns:1fr;
+  .certificate-box {
+    grid-template-columns: 1fr;
   }
 
   .career-grid {
-    grid-template-columns:1fr;
+    grid-template-columns: 1fr;
   }
 
   .evidence-grid {
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns: repeat(2,1fr);
   }
 }
 
-/* SMALL MOBILE */
-
 @media(max-width:520px) {
   section {
-    padding:60px 0;
+    padding: 60px 0;
   }
 
-  .hero {
-    padding-top:50px;
-  }
-
-  .hero-name {
-    font-size:clamp(50px,13vw,68px);
-    letter-spacing:-1px;
-    line-height:1.2;
-    white-space:normal;
-  }
-
-  .hero-intro {
-    font-size:18px;
+  .hero h1 {
+    font-size: clamp(53px, 14vw, 70px);
+    line-height: 1.2;
   }
 
   .hero-role {
-    font-size:18px;
+    font-size: 17px;
   }
 
-  .hero-description {
-    font-size:13px;
+  .hero-photo-wrap {
+    max-width: 290px;
   }
 
-  .hero-buttons {
-    flex-direction:column;
+  .hero-photo {
+    height: 370px;
   }
 
-  .hero-visual {
-    max-width:290px;
+  .photo-caption {
+    bottom: 25px;
+    padding: 11px 13px;
+    max-width: calc(100% - 10px);
   }
 
-  .portrait-frame {
-    height:365px;
+  .photo-caption strong {
+    font-size: 11px;
   }
 
-  .portrait-label {
-    max-width:calc(100% - 12px);
-    padding:10px 13px;
-    bottom:25px;
-  }
-
-  .portrait-label strong {
-    font-size:11px;
-  }
-
-  .info-grid,
+  .experience-grid,
   .requirement-grid,
   .trend-grid,
   .evidence-grid {
-    grid-template-columns:1fr;
+    grid-template-columns: 1fr;
   }
 
   .timeline-item {
-    grid-template-columns:40px 1fr;
-    gap:13px;
+    grid-template-columns: 40px 1fr;
+    gap: 12px;
   }
 
-  .timeline-marker {
-    width:38px;
-    height:38px;
+  .timeline-number {
+    width: 38px;
+    height: 38px;
   }
 
-  .timeline-card {
-    padding:20px;
+  .timeline-content {
+    padding: 20px;
   }
 
-  .timeline-card h3 {
-    font-size:19px;
+  .reflection-box {
+    padding: 30px 23px;
   }
 
-  .reflection {
-    padding:28px 22px;
+  .reflection-box h2 {
+    font-size: 31px;
   }
 
-  .certificate-section {
-    padding:22px;
+  .certificate-box {
+    padding: 22px;
+  }
+}
+
+@media print {
+  header, .hero-actions, .back-top, footer {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+  }
+
+  section {
+    padding: 35px 0;
+    break-inside: avoid;
+  }
+
+  .container {
+    width: 95%;
+  }
+
+  .table-container {
+    overflow: visible;
+  }
+
+  .assessment-table {
+    min-width: 0;
   }
 }
 </style>
@@ -1072,17 +1150,16 @@ footer p {
   <nav class="navbar container">
     <a href="#home" class="logo">NA<span>.</span></a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-      ☰
-    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#about">About Me</a></li>
       <li><a href="#career">Career</a></li>
-      <li><a href="#trends">Future Trends</a></li>
-      <li><a href="#skills">Self Assessment</a></li>
+      <li><a href="#trends">Developments</a></li>
+      <li><a href="#skills">Assessment</a></li>
       <li><a href="#plan">Development Plan</a></li>
+      <li><a href="#reflection">Reflection</a></li>
       <li><a href="#evidence">Evidence</a></li>
       <li><a href="#references">References</a></li>
     </ul>
@@ -1097,155 +1174,175 @@ footer p {
   <div class="container hero-grid">
 
     <div>
-      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-      <p class="hero-intro">Hello, I'm</p>
+      <p class="hero-small">COMPUTER SCIENCE E-PORTFOLIO</p>
 
-      <h1 class="hero-name">Nur <span>Ainaa</span></h1>
+      <h1>Nur <span>Ainaa.</span></h1>
 
-      <h2 class="hero-role">Future Web Application Security Specialist</h2>
+      <h2 class="hero-role">Aspiring Web Application Security Specialist</h2>
 
       <p class="hero-description">
-        A Computer Science student at Universiti Sultan Zainal Abidin
-        with an interest in web development, technology and cybersecurity.
-        I am continuously learning to build digital experiences that are
-        useful, reliable and secure.
+        A Semester 5 Computer Science student at Universiti Sultan Zainal
+        Abidin with a growing interest in web development, technology and
+        cybersecurity. Passionate about learning, creating and exploring
+        how digital applications can be made more secure.
       </p>
 
-      <div class="hero-buttons">
-        <a href="#about" class="btn btn-primary">Explore My Portfolio</a>
-        <a href="#evidence" class="btn btn-outline">View My Work</a>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">Discover My Journey</a>
+        <a href="#evidence" class="btn btn-outline">Explore My Work</a>
       </div>
 
-      <p class="hero-tagline">Learning Today, Securing Tomorrow.</p>
+      <p class="hero-motto">Learning Today, Securing Tomorrow.</p>
     </div>
 
-    <div class="hero-visual">
-      <div class="portrait-frame">
-        <img src="profile.jpg" alt="Nur Ainaa" class="profile-image">
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="profile.jpg" alt="Portrait of Nur Ainaa">
       </div>
 
-      <div class="portrait-label">
+      <div class="photo-caption">
         <strong>Nur Ainaa Binti Mohd Ariff</strong>
-        <span>Computer Science Student</span>
+        <span>Computer Science Student · UniSZA</span>
       </div>
 
-      <div class="decor decor-one"></div>
-      <div class="decor decor-two"></div>
+      <div class="photo-decoration"></div>
     </div>
 
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT ME -->
 
-<section class="light-section" id="about">
+<section class="soft-bg" id="about">
   <div class="container">
 
     <div class="section-heading">
-      <p class="eyebrow">GET TO KNOW ME</p>
-      <h2>About <span>Me</span></h2>
-      <p>A little introduction about my background, experience and interests.</p>
+      <p class="eyebrow">BEHIND THE JOURNEY</p>
+      <h2>More Than Just <span>A Student</span></h2>
+      <p>My background, experiences and the person I aspire to become.</p>
     </div>
 
     <div class="about-grid">
-      <div class="about-text">
-        <h3>My Background</h3>
+
+      <div class="about-story">
+        <p class="eyebrow">HELLO, NICE TO MEET YOU!</p>
+        <h3>A Little About My Journey</h3>
 
         <p>
-          My name is Nur Ainaa Binti Mohd Ariff. I am currently pursuing
-          a Bachelor's Degree in Computer Science (Internet Computing)
-          at Universiti Sultan Zainal Abidin (UniSZA), and I am now in
-          Semester 5.
+          I'm <strong>Nur Ainaa Binti Mohd Ariff</strong>, a Semester 5
+          student pursuing a Bachelor's Degree in Computer Science
+          (Internet Computing) at Universiti Sultan Zainal Abidin (UniSZA).
         </p>
 
         <p>
-          Throughout my studies, I have gained exposure to programming,
-          web development, databases, networking and information security.
-          These learning experiences have encouraged me to explore how
-          technology can be developed and protected.
+          My journey in computing has introduced me to different areas
+          of technology, including programming, web development,
+          databases, networking and information security. Through
+          assignments and practical projects, I have learned that
+          technology is not only about making something work, but also
+          about making it useful, reliable and secure.
         </p>
 
         <p>
-          Besides academic activities, I have also gained working
-          experience in customer service through part-time jobs as a
-          cashier in different businesses. These experiences helped me
-          develop communication, teamwork and problem-solving skills.
+          Beyond academics, I enjoy gaining new experiences through
+          part-time work, university activities, sports and teamwork.
+          Working in different customer service environments has helped
+          me improve my communication, adaptability and sense of
+          responsibility.
         </p>
+
+        <p>
+          I am especially interested in web application security.
+          Although I am still developing my technical knowledge, I am
+          motivated to keep learning and gradually build the skills
+          needed to contribute to safer digital applications.
+        </p>
+
+        <div class="about-quote">
+          "Every experience is an opportunity to learn, grow and become better."
+        </div>
       </div>
 
-      <div class="about-details">
-        <div class="detail-card">
-          <span class="detail-icon">🎓</span>
+      <div class="about-cards">
+
+        <div class="about-card">
+          <div class="about-icon">🎓</div>
           <div>
-            <h4>Education</h4>
-            <p>Bachelor's Degree in Computer Science (Internet Computing)</p>
+            <h4>Academic Journey</h4>
+            <p>Bachelor's Degree in Computer Science (Internet Computing), UniSZA.</p>
           </div>
         </div>
 
-        <div class="detail-card">
-          <span class="detail-icon">🏫</span>
+        <div class="about-card">
+          <div class="about-icon">💻</div>
           <div>
-            <h4>University</h4>
-            <p>Universiti Sultan Zainal Abidin (UniSZA)</p>
+            <h4>Technology Interests</h4>
+            <p>Web development, application security and emerging technologies.</p>
           </div>
         </div>
 
-        <div class="detail-card">
-          <span class="detail-icon">💻</span>
+        <div class="about-card">
+          <div class="about-icon">🤝</div>
           <div>
-            <h4>Area of Interest</h4>
-            <p>Web Development and Cybersecurity</p>
+            <h4>Work & Team Experience</h4>
+            <p>Part-time customer service experience and university committee involvement.</p>
           </div>
         </div>
 
-        <div class="detail-card">
-          <span class="detail-icon">🌱</span>
+        <div class="about-card">
+          <div class="about-icon">🌷</div>
           <div>
-            <h4>Personal Goal</h4>
-            <p>To become a skilled and responsible technology professional.</p>
+            <h4>Personal Values</h4>
+            <p>Continuous learning, responsibility, teamwork and self-improvement.</p>
           </div>
         </div>
+
       </div>
     </div>
 
-    <div class="experience-block">
-      <h3 class="subheading">Additional Experience & Activities</h3>
+    <div class="experience-section">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT SHAPES ME</p>
+        <h2>Experiences That <span>Matter</span></h2>
+      </div>
 
-      <div class="info-grid">
-        <div class="info-card">
-          <h4>Part-Time Work</h4>
-          <p>Cashier experience at SMO, bakery, clothing shop and tudung shop.</p>
+      <div class="experience-grid">
+
+        <div class="experience-card">
+          <h4>Work Experience</h4>
+          <p>Part-time cashier experience at SMO, a bakery, a clothing shop and a tudung shop.</p>
         </div>
 
-        <div class="info-card">
+        <div class="experience-card">
           <h4>Club Involvement</h4>
           <p>Ordinary member of Codex.</p>
         </div>
 
-        <div class="info-card">
+        <div class="experience-card">
           <h4>University Activities</h4>
-          <p>Programme, technical, volunteer, sports and sulam activities.</p>
+          <p>Participation in programmes, technical activities, volunteering, sports and sulam.</p>
         </div>
 
-        <div class="info-card">
-          <h4>Committee Role</h4>
+        <div class="experience-card">
+          <h4>Committee Experience</h4>
           <p>AJK Pengangkutan Ropobro.</p>
         </div>
+
       </div>
     </div>
 
   </div>
 </section>
 
-<!-- CAREER -->
+<!-- CAREER EXPLORATION -->
 
 <section id="career">
   <div class="container">
 
     <div class="section-heading">
-      <p class="eyebrow">MY FUTURE DIRECTION</p>
+      <p class="eyebrow">MY PROFESSIONAL DIRECTION</p>
       <h2>Career <span>Exploration</span></h2>
-      <p>Exploring career opportunities that connect computing and security.</p>
+      <p>Exploring career paths that connect computing and information security.</p>
     </div>
 
     <div class="career-grid">
@@ -1254,19 +1351,19 @@ footer p {
         <div class="career-number">01</div>
         <h3>Web Developer</h3>
         <p>
-          Develops and maintains websites and web applications by combining
-          programming, design and user requirements.
+          Designs, develops and maintains websites and web applications
+          by combining programming, design and user requirements.
         </p>
       </article>
 
-      <article class="career-card career-featured">
+      <article class="career-card career-selected">
         <div class="career-number">02</div>
-        <span class="career-tag">MY SELECTED CAREER</span>
+        <span class="selected-label">MY SELECTED CAREER</span>
         <h3>Web Application Security Specialist</h3>
         <p>
-          Focuses on identifying vulnerabilities, improving application
-          security and helping developers protect web systems against
-          potential cyber threats.
+          Identifies application vulnerabilities, evaluates security
+          controls and helps protect web applications against potential
+          cyber threats.
         </p>
       </article>
 
@@ -1284,43 +1381,44 @@ footer p {
     <div class="career-focus">
       <div>
         <p class="eyebrow">MY CAREER CHOICE</p>
-        <h3>Web Application Security Specialist</h3>
+        <h3>Why Web Application Security?</h3>
       </div>
 
       <p>
-        I am interested in this career because it combines web development
-        with cybersecurity. I want to understand how applications work
-        while learning how to identify weaknesses and build safer
-        digital solutions.
+        I am interested in this career because it combines my interest
+        in web development with the importance of cybersecurity.
+        I want to understand how applications are built while learning
+        how to identify weaknesses, improve security and protect users'
+        information.
       </p>
     </div>
 
-    <div style="margin-top:50px">
+    <div class="requirements">
       <h3 class="subheading">Key Skills and Requirements</h3>
 
       <div class="requirement-grid">
-        <div>
+        <div class="requirement-card">
           <span>01</span>
           <h4>Programming</h4>
-          <p>Understanding programming languages and web technologies.</p>
+          <p>Knowledge of programming languages and web technologies.</p>
         </div>
 
-        <div>
+        <div class="requirement-card">
           <span>02</span>
           <h4>Security Knowledge</h4>
-          <p>Understanding common web vulnerabilities and security principles.</p>
+          <p>Understanding common web vulnerabilities and secure coding principles.</p>
         </div>
 
-        <div>
+        <div class="requirement-card">
           <span>03</span>
           <h4>Problem Solving</h4>
-          <p>Analysing issues and identifying suitable solutions.</p>
+          <p>Ability to analyse technical issues and identify suitable solutions.</p>
         </div>
 
-        <div>
+        <div class="requirement-card">
           <span>04</span>
           <h4>Communication</h4>
-          <p>Explaining technical findings clearly and working with a team.</p>
+          <p>Ability to explain technical findings and collaborate with others.</p>
         </div>
       </div>
     </div>
@@ -1328,41 +1426,59 @@ footer p {
   </div>
 </section>
 
-<!-- FUTURE TRENDS -->
+<!-- FUTURE DEVELOPMENTS -->
 
-<section class="light-section" id="trends">
+<section class="soft-bg" id="trends">
   <div class="container">
 
     <div class="section-heading">
-      <p class="eyebrow">THE TECHNOLOGY LANDSCAPE</p>
+      <p class="eyebrow">LOOKING AHEAD</p>
       <h2>Future <span>Developments</span></h2>
-      <p>Important developments that may influence my chosen career.</p>
+      <p>Technology trends that may influence the future of web application security.</p>
     </div>
 
     <div class="trend-grid">
+
       <article class="trend-card">
-        <span class="trend-icon">🤖</span>
+        <div class="trend-icon">🤖</div>
         <h3>AI in Cybersecurity</h3>
-        <p>Artificial intelligence can support threat detection and help security teams analyse unusual activities.</p>
+        <p>
+          Artificial intelligence can support threat detection,
+          analyse unusual activities and help security teams respond
+          to potential risks.
+        </p>
       </article>
 
       <article class="trend-card">
-        <span class="trend-icon">🔐</span>
+        <div class="trend-icon">🔐</div>
         <h3>Secure Software Development</h3>
-        <p>Security practices are increasingly integrated throughout the software development lifecycle.</p>
+        <p>
+          Security practices are increasingly integrated throughout
+          the software development lifecycle to reduce weaknesses
+          before applications are released.
+        </p>
       </article>
 
       <article class="trend-card">
-        <span class="trend-icon">☁️</span>
+        <div class="trend-icon">☁️</div>
         <h3>Cloud Application Security</h3>
-        <p>As more services move to cloud platforms, protecting applications and data becomes increasingly important.</p>
+        <p>
+          As organisations use more cloud services, protecting
+          applications, access and stored information becomes
+          increasingly important.
+        </p>
       </article>
 
       <article class="trend-card">
-        <span class="trend-icon">🧪</span>
+        <div class="trend-icon">🧪</div>
         <h3>Continuous Security Testing</h3>
-        <p>Regular testing helps identify weaknesses earlier and supports more secure application releases.</p>
+        <p>
+          Regular security testing helps developers identify
+          vulnerabilities earlier and improve application
+          protection over time.
+        </p>
       </article>
+
     </div>
 
   </div>
@@ -1374,13 +1490,14 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
-      <p class="eyebrow">KNOWING MY STRENGTHS</p>
-      <h2>Self Assessment & <span>Competency Gaps</span></h2>
-      <p>Reviewing my current abilities and areas that need further development.</p>
+      <p class="eyebrow">UNDERSTANDING MY ABILITIES</p>
+      <h2>Self-Assessment & <span>Competency Gaps</span></h2>
+      <p>Evaluating my current abilities and identifying areas for improvement.</p>
     </div>
 
-    <div class="table-wrap">
+    <div class="table-container">
       <table class="assessment-table">
+
         <thead>
           <tr>
             <th>Skill Area</th>
@@ -1397,7 +1514,7 @@ footer p {
             <td>Basic to Intermediate</td>
             <td>Strong programming and coding practices</td>
             <td>Need more practice with complex applications</td>
-            <td>Build more web-based projects and practise coding.</td>
+            <td>Build more web projects and practise coding regularly.</td>
           </tr>
 
           <tr>
@@ -1411,8 +1528,8 @@ footer p {
           <tr>
             <td>Cybersecurity</td>
             <td>Basic</td>
-            <td>Understanding of web vulnerabilities and security testing</td>
-            <td>Limited practical exposure to security testing</td>
+            <td>Understanding of vulnerabilities and security testing</td>
+            <td>Limited practical security testing experience</td>
             <td>Study OWASP resources and practise in safe lab environments.</td>
           </tr>
 
@@ -1420,7 +1537,7 @@ footer p {
             <td>Problem Solving</td>
             <td>Developing</td>
             <td>Ability to analyse and resolve technical issues</td>
-            <td>Need more experience with unfamiliar problems</td>
+            <td>Need more exposure to unfamiliar problems</td>
             <td>Practise debugging and complete technical challenges.</td>
           </tr>
 
@@ -1435,43 +1552,44 @@ footer p {
           <tr>
             <td>Teamwork</td>
             <td>Developing</td>
-            <td>Collaborate effectively with different team members</td>
+            <td>Ability to collaborate with different team members</td>
             <td>Need more experience in structured team projects</td>
-            <td>Take part in collaborative academic and extracurricular activities.</td>
+            <td>Take part in collaborative academic activities.</td>
           </tr>
         </tbody>
+
       </table>
     </div>
 
     <p class="table-note">
-      The assessment reflects my current learning progress and identifies
-      areas that I plan to strengthen before entering the industry.
+      Note: This self-assessment represents my current learning progress
+      and the areas I intend to strengthen.
     </p>
 
   </div>
 </section>
 
-<!-- DEVELOPMENT PLAN -->
+<!-- PERSONAL DEVELOPMENT PLAN -->
 
-<section class="light-section" id="plan">
+<section class="soft-bg" id="plan">
   <div class="container">
 
     <div class="section-heading">
       <p class="eyebrow">MY ROADMAP</p>
       <h2>Personal Development <span>Plan</span></h2>
-      <p>A step-by-step plan to prepare myself for a career in web application security.</p>
+      <p>A practical roadmap to prepare myself for a future career in web application security.</p>
     </div>
 
     <div class="timeline">
 
       <article class="timeline-item">
-        <div class="timeline-marker">01</div>
-        <div class="timeline-card">
+        <div class="timeline-number">01</div>
+        <div class="timeline-content">
           <span class="timeline-period">2026 · Semester 5</span>
           <h3>Strengthen the Fundamentals</h3>
           <ul>
-            <li>Improve programming and web development skills.</li>
-            <li>Understand basic network and application security.</li>
+            <li>Improve programming and web development knowledge.</li>
+            <li>Understand basic networking and application security.</li>
             <li>Complete academic projects and document my learning.</li>
           </ul>
         </div>
@@ -1480,14 +1598,14 @@ footer p {
       <div class="timeline-arrow">↓</div>
 
       <article class="timeline-item">
-        <div class="timeline-marker">02</div>
-        <div class="timeline-card">
+        <div class="timeline-number">02</div>
+        <div class="timeline-content">
           <span class="timeline-period">2027 · Next Academic Stage</span>
           <h3>Develop Practical Skills</h3>
           <ul>
             <li>Build more complete web applications.</li>
             <li>Explore OWASP Top 10 and secure coding practices.</li>
-            <li>Practise identifying common vulnerabilities in safe environments.</li>
+            <li>Practise identifying vulnerabilities in safe environments.</li>
           </ul>
         </div>
       </article>
@@ -1495,14 +1613,14 @@ footer p {
       <div class="timeline-arrow">↓</div>
 
       <article class="timeline-item">
-        <div class="timeline-marker">03</div>
-        <div class="timeline-card">
+        <div class="timeline-number">03</div>
+        <div class="timeline-content">
           <span class="timeline-period">Final Year</span>
           <h3>Apply Knowledge Through Projects</h3>
           <ul>
             <li>Complete a final-year project related to computing.</li>
             <li>Apply secure development principles in project work.</li>
-            <li>Prepare a portfolio that demonstrates my technical abilities.</li>
+            <li>Prepare a portfolio to demonstrate my technical abilities.</li>
           </ul>
         </div>
       </article>
@@ -1510,14 +1628,14 @@ footer p {
       <div class="timeline-arrow">↓</div>
 
       <article class="timeline-item">
-        <div class="timeline-marker">04</div>
-        <div class="timeline-card">
+        <div class="timeline-number">04</div>
+        <div class="timeline-content">
           <span class="timeline-period">After Graduation</span>
           <h3>Gain Industry Experience</h3>
           <ul>
             <li>Apply for relevant internships or entry-level positions.</li>
             <li>Learn from experienced developers and security professionals.</li>
-            <li>Continue developing practical and professional skills.</li>
+            <li>Continue improving practical and professional skills.</li>
           </ul>
         </div>
       </article>
@@ -1525,8 +1643,8 @@ footer p {
       <div class="timeline-arrow">↓</div>
 
       <article class="timeline-item">
-        <div class="timeline-marker">05</div>
-        <div class="timeline-card">
+        <div class="timeline-number">05</div>
+        <div class="timeline-content">
           <span class="timeline-period">Long-Term Goal</span>
           <h3>Become a Web Application Security Specialist</h3>
           <ul>
@@ -1541,49 +1659,60 @@ footer p {
   </div>
 </section>
 
-<!-- REFLECTION -->
+<!-- PERSONAL REFLECTION -->
 
 <section id="reflection">
   <div class="container">
-    <div class="reflection">
+
+    <div class="reflection-box">
       <p class="eyebrow">LOOKING BACK, MOVING FORWARD</p>
-      <h2>Personal <span>Reflection</span></h2>
+      <h2>Personal Reflection</h2>
 
       <p>
-        Preparing this e-portfolio has helped me reflect on my academic
-        journey, current abilities and future career direction. Through
-        my studies and project experiences, I have realised that becoming
-        a professional in computing requires more than technical knowledge.
-        Communication, teamwork, responsibility and continuous learning
-        are also important.
+        Preparing this e-portfolio has given me an opportunity to reflect
+        on my academic journey, current abilities and future career
+        direction. Throughout my studies, I have been exposed to different
+        areas of computing that have helped me understand the importance
+        of both technical and professional skills.
+      </p>
+
+      <p>
+        I have also learned that becoming a professional in technology
+        requires more than academic knowledge. Communication, teamwork,
+        responsibility and the willingness to learn are equally important.
+        My project experiences and extracurricular activities have helped
+        me appreciate these qualities.
       </p>
 
       <p>
         Although I still have areas to improve, I believe that consistent
-        practice and real project experience will help me become more
-        confident. My goal is to keep learning and work towards a career
-        where I can contribute to developing secure and useful web
-        applications.
+        practice and practical experience will help me become more
+        confident. Moving forward, I hope to strengthen my knowledge
+        of web application security and work towards becoming a
+        responsible technology professional.
       </p>
     </div>
+
   </div>
 </section>
 
 <!-- SUPPORTING EVIDENCE -->
 
-<section class="light-section" id="evidence">
+<section class="soft-bg" id="evidence">
   <div class="container">
 
     <div class="section-heading">
       <p class="eyebrow">MY LEARNING JOURNEY</p>
       <h2>Supporting <span>Evidence</span></h2>
-      <p>Selected projects, activities and achievements that represent my experiences.</p>
+      <p>Selected projects, activities and experiences from my university journey.</p>
     </div>
 
     <div class="evidence-grid">
 
       <article class="evidence-card">
-        <img src="iot-project.jpg" alt="Smart Study Planner project" loading="lazy">
+        <div class="evidence-image">
+          <img src="iot-project.jpg" alt="Smart Study Planner project" loading="lazy">
+        </div>
         <div class="evidence-content">
           <span class="evidence-type">IoT Project</span>
           <h3>Smart Study Planner</h3>
@@ -1592,7 +1721,9 @@ footer p {
       </article>
 
       <article class="evidence-card">
-        <img src="campus-system.jpg" alt="Campus system project" loading="lazy">
+        <div class="evidence-image">
+          <img src="campus-system.jpg" alt="Campus Lost and Found system" loading="lazy">
+        </div>
         <div class="evidence-content">
           <span class="evidence-type">Web Development</span>
           <h3>Campus Lost & Found</h3>
@@ -1601,7 +1732,9 @@ footer p {
       </article>
 
       <article class="evidence-card">
-        <img src="currency-converter.jpg" alt="Currency converter project" loading="lazy">
+        <div class="evidence-image">
+          <img src="currency-converter.jpg" alt="Currency Converter project" loading="lazy">
+        </div>
         <div class="evidence-content">
           <span class="evidence-type">Java Project</span>
           <h3>Currency Converter</h3>
@@ -1610,27 +1743,33 @@ footer p {
       </article>
 
       <article class="evidence-card">
-        <img src="robopro-team.jpg" alt="Ropobro team" loading="lazy">
+        <div class="evidence-image">
+          <img src="robopro-team.jpg" alt="Ropobro team activity" loading="lazy">
+        </div>
         <div class="evidence-content">
-          <span class="evidence-type">Team Activity</span>
-          <h3>Ropobro</h3>
+          <span class="evidence-type">University Involvement</span>
+          <h3>Ropobro Team</h3>
           <p>Team involvement and experience as a committee member for transportation.</p>
         </div>
       </article>
 
       <article class="evidence-card">
-        <img src="sukum.jpg" alt="SUKUM sports activity" loading="lazy">
+        <div class="evidence-image">
+          <img src="sukum.jpg" alt="SUKUM sports participation" loading="lazy">
+        </div>
         <div class="evidence-content">
-          <span class="evidence-type">Sports</span>
+          <span class="evidence-type">Sports Activity</span>
           <h3>SUKUM</h3>
           <p>Participation in a university sports activity.</p>
         </div>
       </article>
 
       <article class="evidence-card">
-        <img src="tm-marathon.jpg" alt="Terengganu Marathon 2026" loading="lazy">
+        <div class="evidence-image">
+          <img src="tm-marathon.jpg" alt="Terengganu Marathon 2026" loading="lazy">
+        </div>
         <div class="evidence-content">
-          <span class="evidence-type">Sports</span>
+          <span class="evidence-type">Sports Activity</span>
           <h3>Terengganu Marathon 2026</h3>
           <p>An experience that encouraged discipline, commitment and perseverance.</p>
         </div>
@@ -1638,22 +1777,24 @@ footer p {
 
     </div>
 
-    <div class="certificate-section">
-      <div class="certificate-text">
+    <div class="certificate-box">
+
+      <div class="certificate-info">
         <p class="eyebrow">CERTIFICATE</p>
         <h3>SUKIPT Participation</h3>
         <p>
           This certificate represents my participation in SUKIPT and
           reflects my involvement in university sports activities.
         </p>
-        <a class="btn btn-primary" href="certificate-sukipt.jpg" target="_blank" rel="noopener">
+        <a href="certificate-sukipt.jpg" target="_blank" rel="noopener" class="btn btn-primary">
           View Certificate
         </a>
       </div>
 
-      <a class="certificate-image-link" href="certificate-sukipt.jpg" target="_blank" rel="noopener">
+      <a href="certificate-sukipt.jpg" target="_blank" rel="noopener" class="certificate-image">
         <img src="certificate-sukipt.jpg" alt="SUKIPT certificate" loading="lazy">
       </a>
+
     </div>
 
   </div>
@@ -1665,32 +1806,32 @@ footer p {
   <div class="container">
 
     <div class="section-heading">
-      <p class="eyebrow">LEARNING RESOURCES</p>
+      <p class="eyebrow">ACADEMIC RESOURCES</p>
       <h2>References</h2>
-      <p>Selected resources related to web application security and cybersecurity.</p>
+      <p>Resources used to support my understanding of web application security.</p>
     </div>
 
     <div class="references-list">
 
-      <article class="reference-item">
+      <article class="reference">
         <span class="reference-number">01</span>
         <div>
           <h3>OWASP Top 10 (2021)</h3>
-          <p>Open Worldwide Application Security Project. Awareness document for web application security risks.</p>
+          <p>Open Worldwide Application Security Project. Awareness document covering major web application security risks.</p>
           <a href="https://owasp.org/Top10/" target="_blank" rel="noopener">Visit OWASP Top 10 ↗</a>
         </div>
       </article>
 
-      <article class="reference-item">
+      <article class="reference">
         <span class="reference-number">02</span>
         <div>
           <h3>OWASP Application Security Verification Standard</h3>
-          <p>A framework for testing web application security controls and requirements.</p>
+          <p>A framework for verifying web application security controls and requirements.</p>
           <a href="https://owasp.org/www-project-application-security-verification-standard/" target="_blank" rel="noopener">Visit OWASP ASVS ↗</a>
         </div>
       </article>
 
-      <article class="reference-item">
+      <article class="reference">
         <span class="reference-number">03</span>
         <div>
           <h3>NIST Cybersecurity Framework 2.0 (2024)</h3>
@@ -1699,11 +1840,11 @@ footer p {
         </div>
       </article>
 
-      <article class="reference-item">
+      <article class="reference">
         <span class="reference-number">04</span>
         <div>
           <h3>CISA Secure by Design</h3>
-          <p>Guidance that encourages security to be considered throughout product development.</p>
+          <p>Guidance encouraging security to be considered throughout product development.</p>
           <a href="https://www.cisa.gov/securebydesign" target="_blank" rel="noopener">Visit CISA ↗</a>
         </div>
       </article>
@@ -1714,23 +1855,25 @@ footer p {
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
   <div class="container">
     <a href="#home" class="logo footer-logo">NA<span>.</span></a>
     <p>Nur Ainaa Binti Mohd Ariff</p>
-    <p class="footer-small">Learning Today, Securing Tomorrow.</p>
-    <p class="copyright">© <span id="year"></span> Nur Ainaa. All rights reserved.</p>
+    <p class="footer-tagline">Learning Today, Securing Tomorrow.</p>
+    <p class="footer-copy">© <span id="year"></span> Nur Ainaa. All rights reserved.</p>
   </div>
 </footer>
 
-<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
-  const backToTop = document.getElementById("backToTop");
+  const backTop = document.getElementById("backTop");
   const year = document.getElementById("year");
 
   if (year) {
@@ -1739,9 +1882,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", function () {
-      const opened = navLinks.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(opened));
-      menuToggle.textContent = opened ? "✕" : "☰";
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
     });
 
     navLinks.querySelectorAll("a").forEach(function (link) {
@@ -1754,13 +1897,13 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   window.addEventListener("scroll", function () {
-    if (backToTop) {
-      backToTop.classList.toggle("visible", window.scrollY > 400);
+    if (backTop) {
+      backTop.classList.toggle("show", window.scrollY > 350);
     }
   });
 
-  if (backToTop) {
-    backToTop.addEventListener("click", function () {
+  if (backTop) {
+    backTop.addEventListener("click", function () {
       window.scrollTo({
         top: 0,
         behavior: "smooth"
@@ -1783,7 +1926,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   }, {
-    rootMargin: "-30% 0px -60% 0px"
+    rootMargin: "-25% 0px -65% 0px"
   });
 
   sections.forEach(function (section) {
