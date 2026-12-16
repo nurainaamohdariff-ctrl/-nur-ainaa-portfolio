@@ -258,49 +258,101 @@ img { display: block; max-width: 100%; }
   font-size: .9rem;
 }
 
-/* ABOUT */
+
+/* ABOUT ME - ELEGANT EDITORIAL DESIGN */
+
+#about {
+  background: #fbf8f5;
+}
+
+#about .section-title {
+  margin-bottom: 35px;
+}
+
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: start;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.about-copy {
+  padding: 32px;
+  background: #ffffff;
+  border-left: 4px solid #b77b8d;
+  border-radius: 4px 12px 12px 4px;
+  box-shadow: 0 12px 35px rgba(60,29,45,.06);
 }
 
 .about-copy p {
-  color: var(--muted);
+  color: #756a6e;
   font-size: 1.06rem;
-  line-height: 1.95;
+  line-height: 2;
   margin-bottom: 20px;
+  text-align: justify;
+}
+
+.about-copy p:last-child {
+  margin-bottom: 0;
 }
 
 .profile-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 15px;
+  gap: 16px;
 }
 
 .info-card {
-  padding: 21px;
-  background: white;
-  border: 1px solid var(--line);
-  border-radius: 8px;
+  position: relative;
+  padding: 23px 20px;
+  min-height: 125px;
+  background: #ffffff;
+  border: 1px solid #eadfe2;
+  border-radius: 10px;
+  box-shadow: 0 7px 20px rgba(60,29,45,.04);
+  transition: .3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  border-color: #b77b8d;
+  box-shadow: 0 12px 28px rgba(60,29,45,.09);
 }
 
 .info-card span {
   display: block;
-  color: var(--rose);
-  font-size: .8rem;
+  color: #b77b8d;
+  font-size: .78rem;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 1.2px;
   text-transform: uppercase;
-  margin-bottom: 7px;
+  margin-bottom: 9px;
 }
 
 .info-card strong {
   display: block;
-  color: var(--wine-dark);
+  color: #54283b;
+  font-family: 'DM Sans', sans-serif;
   font-size: .98rem;
-  line-height: 1.6;
+  line-height: 1.65;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 450px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-copy {
+    padding: 23px;
+  }
 }
 
 /* CARDS */
