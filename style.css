@@ -551,53 +551,67 @@ section {
   color: var(--muted);
 }
 
+
 /* =====================================
    10. PERSONAL REFLECTION
 ===================================== */
 
+#reflection,
 .reflection-section {
   background: linear-gradient(135deg, #3c1d2d, #54283b);
-  text-align: center;
+  text-align: center !important;
 }
 
+#reflection .container,
 .reflection-section .container {
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center !important;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.reflection-section .eyebrow {
-  color: #d7b98e;
-  text-align: center;
-}
-
+#reflection .eyebrow,
+.reflection-section .eyebrow,
+#reflection .section-title,
 .reflection-section .section-title {
-  color: #ffffff;
-  text-align: center;
-  margin-bottom: 30px;
+  width: 100%;
+  text-align: center !important;
 }
 
-.reflection-content {
+#reflection .reflection-content,
+.reflection-section .reflection-content {
   width: 100%;
   max-width: 900px;
+  margin: 0 auto !important;
   padding: 45px 50px;
-  margin: 0 auto;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 14px;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  text-align: center !important;
 }
 
-.reflection-content p {
+#reflection .reflection-content p,
+.reflection-section .reflection-content p {
+  width: 100%;
+  margin: 0 auto 23px !important;
   color: #f0e5e9;
   font-size: 1.08rem;
   line-height: 2;
-  text-align: center;
-  margin-bottom: 23px;
+  text-align: center !important;
 }
 
-.reflection-content p:last-child {
-  margin-bottom: 0;
+#reflection .reflection-content p:last-child,
+.reflection-section .reflection-content p:last-child {
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 600px) {
+  #reflection .reflection-content,
+  .reflection-section .reflection-content {
+    padding: 27px 22px;
+  }
 }
 
 /* =====================================
