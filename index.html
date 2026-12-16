@@ -2,517 +2,583 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Academic e-portfolio of Nur Ainaa Binti Mohd Ariff, Computer Science student at UniSZA.">
-<title>Nur Ainaa Binti Mohd Ariff | Academic Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nur Ainaa's Computer Science and Web Application Security portfolio.">
+  <title>Nur Ainaa | Professional Portfolio</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-<style>
-:root {
- --plum:#39283f;
- --plum-light:#59425f;
- --rose:#c47e9d;
- --rose-light:#f2dce7;
- --lavender:#eee9f7;
- --cream:#fffaf7;
- --white:#ffffff;
- --text:#423b49;
- --muted:#817887;
- --line:#eee5ed;
- --shadow:0 15px 45px rgba(57,40,63,.09);
-}
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);line-height:1.75}
-a{text-decoration:none;color:inherit}
-img{display:block;max-width:100%}
-.container{width:min(1160px,90%);margin:auto}
-section{padding:90px 0;scroll-margin-top:85px}
-.soft{background:#fbf3f7}
-.lavender{background:#f3eff9}
-.eyebrow{font-size:10px;font-weight:800;letter-spacing:2.5px;color:var(--rose);text-transform:uppercase}
-.heading{text-align:center;max-width:760px;margin:0 auto 45px}
-.heading h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,46px);line-height:1.2;color:var(--plum);margin:10px 0}
-.heading h2 span{color:var(--rose)}
-.heading p{font-size:14px;color:var(--muted)}
-header{position:sticky;top:0;z-index:100;background:rgba(255,250,247,.96);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-family:'Playfair Display',serif;font-size:25px;font-weight:800;color:var(--plum)}
-.logo span{color:var(--rose)}
-.nav-links{display:flex;align-items:center;gap:19px}
-.nav-links a{font-size:11px;font-weight:700;color:#766b7a;transition:.2s}
-.nav-links a:hover{color:var(--rose)}
-.nav-links .nav-contact{background:var(--plum);color:white;padding:10px 15px;border-radius:30px}
-.menu-btn{display:none;background:var(--plum);color:white;border:0;border-radius:8px;padding:10px 13px;font-size:18px}
-.hero{min-height:660px;display:flex;align-items:center;background:radial-gradient(circle at 85% 15%,#ead8e8 0,transparent 30%),linear-gradient(125deg,#fffaf7,#f2edf8);overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:75px 0}
-.pill{display:inline-block;background:white;border:1px solid var(--line);border-radius:30px;padding:8px 15px;color:var(--plum);font-size:10px;font-weight:800;margin-bottom:23px}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(43px,6vw,70px);line-height:1.12;color:var(--plum);margin-bottom:20px}
-.hero h1 span{display:block;color:var(--rose)}
-.hero-copy{font-size:15px;color:var(--muted);max-width:580px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:30px;font-size:12px;font-weight:800;transition:.25s}
-.primary{background:var(--plum);color:white;box-shadow:var(--shadow)}
-.secondary{border:1px solid #d9c6d8;color:var(--plum);background:white}
-.btn:hover{transform:translateY(-3px)}
-.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:11px;font-weight:700}
-.hero-meta i{color:var(--rose);margin-right:5px}
-.portrait{max-width:370px;margin:auto;position:relative;padding:12px;background:white;border-radius:190px 190px 25px 25px;box-shadow:var(--shadow);transform:rotate(2deg)}
-.portrait img{width:100%;height:440px;object-fit:cover;object-position:center;border-radius:180px 180px 18px 18px;background:var(--lavender)}
-.portrait-label{position:absolute;bottom:35px;left:-35px;background:var(--plum);color:white;padding:14px 18px;border-radius:12px;transform:rotate(-2deg);font-size:10px}
-.portrait-label{
- position:absolute;
- bottom:35px;
- left:-25px;
- max-width:calc(100% + 10px);
- width:max-content;
- padding:13px 16px;
- border-radius:12px;
- background:var(--plum);
- color:white;
- font-size:10px;
- transform:rotate(-2deg);
-}
-
-.portrait-label strong{
- display:block;
- font-size:11px;
- line-height:1.5;
- white-space:normal;
- overflow-wrap:anywhere;
-}
-.card{background:white;border:1px solid var(--line);border-radius:17px;padding:27px;box-shadow:var(--shadow)}
-.card h3{font-size:18px;color:var(--plum);margin-bottom:12px}
-.card p{font-size:13px;color:var(--muted)}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
-.about-story{background:linear-gradient(145deg,#fff,#fbf0f5)}
-.about-story h3{font-family:'Playfair Display',serif;font-size:26px;margin:10px 0;color:var(--plum)}
-.about-story p{margin-top:12px}
-.quote{border-left:3px solid var(--rose);padding:12px 17px;margin-top:22px;background:#fff8fb;color:var(--plum);font-size:13px;font-style:italic}
-.details{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.detail{background:white;border:1px solid var(--line);border-left:4px solid var(--rose);border-radius:12px;padding:16px}
-.detail span{display:block;font-size:9px;font-weight:800;letter-spacing:1px;color:var(--rose);margin-bottom:6px}
-.detail strong{font-size:11px;color:var(--plum)}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-.tags span{background:var(--lavender);color:var(--plum);border-radius:30px;padding:7px 12px;font-size:10px;font-weight:700}
-.subhead{margin:45px 0 20px}
-.subhead h3{font-family:'Playfair Display',serif;font-size:25px;color:var(--plum);margin-top:5px}
-.career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.career{background:white;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:var(--shadow);position:relative}
-.career.featured{border:2px solid var(--rose);background:linear-gradient(145deg,#fff,#fbf0f5)}
-.career-icon{width:48px;height:48px;border-radius:13px;background:var(--lavender);display:grid;place-items:center;color:var(--plum);font-size:20px;margin-bottom:17px}
-.career h3{font-size:17px;color:var(--plum);margin-bottom:9px}
-.career p{font-size:12px;color:var(--muted)}
-.career-label{font-size:9px;font-weight:800;color:var(--rose);letter-spacing:1px}
-.selected{display:inline-block;margin-top:15px;background:var(--rose-light);color:var(--plum);padding:6px 10px;border-radius:20px;font-size:9px;font-weight:800}
-.dark{background:var(--plum);color:white}
-.dark .heading h2{color:white}
-.dark .heading p{color:#d4cbd8}
-.dark .eyebrow{color:#f0c5d8}
-.security-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;align-items:start}
-.security-panel{padding:28px;border:1px solid #ffffff24;background:#ffffff0b;border-radius:15px}
-.security-panel h3{font-family:'Playfair Display',serif;font-size:25px;margin-bottom:12px}
-.security-panel p,.security-panel li{font-size:13px;color:#e1d9e4}
-.security-panel ul{padding-left:20px;margin-top:10px}
-.security-panel li{margin:8px 0}
-.security-list{display:grid;gap:12px}
-.security-item{padding:19px;background:#ffffff0b;border:1px solid #ffffff20;border-radius:12px}
-.security-item h4{font-size:14px;margin-bottom:6px;color:#f3d9e5}
-.security-item p{font-size:12px;color:#e1d9e4}
-.future-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.future-card{background:white;border:1px solid var(--line);border-radius:15px;padding:25px}
-.future-card h3{color:var(--plum);font-size:17px;margin:10px 0}
-.future-card p{font-size:12px;color:var(--muted)}
-.future-tag{font-size:9px;color:var(--rose);font-weight:800;letter-spacing:1px}
-.future-note{margin-top:20px;background:var(--plum);color:white;padding:22px;border-radius:13px;font-size:13px}
-.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px;background:white;box-shadow:var(--shadow)}
-table{width:100%;min-width:850px;border-collapse:collapse}
-th{background:var(--plum);color:white;padding:15px 12px;font-size:11px;text-align:center}
-td{padding:15px 12px;border:1px solid var(--line);font-size:11px;color:var(--muted);text-align:center;vertical-align:middle}
-td:first-child{font-weight:800;color:var(--plum);background:#faf7f8}
-tbody tr:nth-child(even){background:#fcfafb}
-.level{display:inline-block;padding:5px 10px;border-radius:20px;background:var(--lavender);color:var(--plum);font-size:9px;font-weight:800}
-.note{font-size:11px;color:var(--muted);text-align:center;margin-top:14px}
-.plan-intro{text-align:center;color:var(--muted);font-size:13px;max-width:750px;margin:-20px auto 35px}
-.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;align-items:stretch}
-.plan{background:white;border:1px solid var(--line);border-radius:14px;padding:21px 17px;box-shadow:var(--shadow);position:relative}
-.plan .year{color:var(--rose);font-size:10px;font-weight:800;letter-spacing:1px}
-.plan h3{color:var(--plum);font-size:15px;margin:10px 0}
-.plan p,.plan li{font-size:11px;color:var(--muted)}
-.plan ul{padding-left:16px;margin-top:10px}
-.plan li{margin:5px 0}
-.plan-arrow{position:absolute;right:-15px;top:43%;z-index:2;color:var(--rose);font-size:19px}
-.target{display:block;background:var(--rose-light);color:var(--plum);font-size:9px;font-weight:800;padding:7px 9px;border-radius:7px;margin-top:14px}
-.reflection{max-width:900px;margin:auto;background:white;border:1px solid var(--line);border-radius:18px;padding:35px;box-shadow:var(--shadow)}
-.reflection p{font-size:13px;color:var(--muted);margin-top:13px}
-.reflection strong{color:var(--plum)}
-.evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.evidence{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
-.evidence img{width:100%;height:205px;object-fit:cover;background:var(--lavender)}
-.evidence-body{padding:17px}
-.evidence-body h3{font-size:14px;color:var(--plum);margin-bottom:6px}
-.evidence-body p{font-size:11px;color:var(--muted)}
-.evidence-label{display:inline-block;margin-top:10px;padding:5px 9px;border-radius:20px;background:var(--lavender);color:var(--plum);font-size:9px;font-weight:800}
-.certificate-box{margin-top:25px;background:white;border:1px solid var(--line);border-radius:16px;padding:25px;text-align:center;box-shadow:var(--shadow)}
-.certificate-box h3{color:var(--plum);font-size:18px}
-.certificate-box p{color:var(--muted);font-size:12px;margin:6px 0 18px}
-.certificate-box img{width:min(650px,100%);max-height:500px;object-fit:contain;margin:auto;background:#faf8f5;padding:10px;border-radius:10px}
-.reference-list{max-width:900px;margin:auto;background:white;border:1px solid var(--line);border-radius:15px;padding:28px;box-shadow:var(--shadow)}
-.reference-list ol{padding-left:22px}
-.reference-list li{font-size:12px;color:var(--muted);margin:13px 0;overflow-wrap:anywhere}
-.reference-list a{color:#98627c;text-decoration:underline}
-footer{background:#211a2b;color:#d6d4dd;padding:35px 0}
-.footer-content{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
-.footer-content strong{font-family:'Playfair Display',serif;color:white;font-size:18px}
-.footer-content p{font-size:11px;color:#c1bac8}
-.footer-links{display:flex;gap:17px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:#e5dce8}
-.footer-bottom{border-top:1px solid #ffffff22;margin-top:25px;padding-top:18px;font-size:10px;color:#aaa3b2}
-.back-top{position:fixed;right:20px;bottom:20px;width:42px;height:42px;background:var(--rose);color:white;border-radius:50%;display:grid;place-items:center;box-shadow:var(--shadow)}
-@media(max-width:1050px){
- .nav-links{gap:10px}
- .nav-links a{font-size:10px}
- .timeline{grid-template-columns:repeat(3,1fr)}
- .plan-arrow{display:none}
-}
-@media(max-width:750px){
- section{padding:65px 0}
- .menu-btn{display:block}
- .nav-links{display:none;position:absolute;top:76px;left:0;width:100%;background:var(--cream);padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}
- .nav-links.open{display:flex}
- .nav-links a{font-size:13px;padding:9px}
- .hero-grid,.about-grid,.security-grid{grid-template-columns:1fr}
- .hero-grid{padding:55px 0;gap:35px}
- .hero-visual{max-width:290px}
- .portrait img{height:350px}
- .portrait-label{left:-15px}
- .career-grid{grid-template-columns:1fr}
- .future-grid{grid-template-columns:1fr}
- .timeline{grid-template-columns:1fr 1fr}
- .evidence-grid{grid-template-columns:1fr 1fr}
- .reflection{padding:23px}
-}
-@media(max-width:480px){
- .details{grid-template-columns:1fr 1fr}
- .timeline,.evidence-grid{grid-template-columns:1fr}
- .hero h1{font-size:43px}
- .footer-content{flex-direction:column;align-items:flex-start}
-}
-</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">NA<span>.</span></a>
 
-<header>
- <div class="container nav">
-  <a href="#home" class="logo">NA<span>.</span></a>
-  <button class="menu-btn" id="menuBtn" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
-  <nav class="nav-links" id="navLinks">
-   <a href="#home">Home</a>
-   <a href="#about">About</a>
-   <a href="#career">Career</a>
-   <a href="#security">Security</a>
-   <a href="#future">Future</a>
-   <a href="#assessment">Skills</a>
-   <a href="#plan">Plan</a>
-   <a href="#reflection">Reflection</a>
-   <a href="#evidence">Evidence</a>
-   <a href="#references" class="nav-contact">References</a>
-  </nav>
- </div>
-</header>
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
 
-<main>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#skills">Self Assessment</a></li>
+        <li><a href="#plan">Development Plan</a></li>
+        <li><a href="#evidence">Evidence</a></li>
+        <li><a href="#references">References</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<!-- HERO -->
-<section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <span class="pill"><i class="fa-solid fa-graduation-cap"></i> COMPUTER SCIENCE E-PORTFOLIO</span>
-   <h1>Designing the Web.<span>Securing the Future.</span></h1>
-   <p class="hero-copy">Hi, I am <strong>Nur Ainaa Binti Mohd Ariff</strong>, a Computer Science student at Universiti Sultan Zainal Abidin (UniSZA). I am passionate about technology, web development and cybersecurity. I am building my knowledge and skills towards a future in Web Application Security.</p>
-   <div class="actions">
-    <a class="btn primary" href="#about">Discover My Journey <i class="fa-solid fa-arrow-right"></i></a>
-    <a class="btn secondary" href="#career">Explore My Career</a>
-   </div>
-   <div class="hero-meta">
-    <span><i class="fa-solid fa-graduation-cap"></i> Semester 5</span>
-    <span><i class="fa-solid fa-laptop-code"></i> Internet Computing</span>
-    <span><i class="fa-solid fa-building-columns"></i> UniSZA</span>
-   </div>
-  </div>
-  <div class="hero-visual">
-   <div class="portrait">
-    <img src="profile.jpg" alt="Profile picture of Nur Ainaa Binti Mohd Ariff">
-   </div>
-   <div class="portrait-label"><strong>Nur Ainaa Binti Mohd Ariff</strong>Future Web Security Specialist</div>
-  </div>
- </div>
-</section>
+  <main>
+    <!-- HOME -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-<!-- SECTION A -->
-<section id="about">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION A · MY BACKGROUND</span>
-   <h2>Get to Know <span>Me</span></h2>
-   <p>Every career journey begins with learning, curiosity and the willingness to grow.</p>
-  </div>
-  <div class="about-grid">
-   <article class="card about-story">
-    <span class="eyebrow">A LITTLE ABOUT ME</span>
-    <h3>Learning, exploring and growing.</h3>
-    <p>I am currently pursuing a Bachelor's Degree in Computer Science (Internet Computing) at Universiti Sultan Zainal Abidin (UniSZA), and I am now in Semester 5.</p>
-    <p>Throughout my academic journey, I have been introduced to programming, web development, database management, computer networks and information security. These subjects have helped me understand how technology works and how digital solutions can support everyday needs.</p>
-    <p>I enjoy exploring new technologies, developing systems and learning how applications can be made more secure and reliable. I hope to continue improving my technical and personal skills as I prepare for my future career.</p>
-    <div class="quote">“Learning is a continuous process, and every experience is an opportunity to become better.”</div>
-   </article>
-   <div class="details">
-    <div class="detail"><span>FULL NAME</span><strong>Nur Ainaa Binti Mohd Ariff</strong></div>
-    <div class="detail"><span>UNIVERSITY</span><strong>Universiti Sultan Zainal Abidin</strong></div>
-    <div class="detail"><span>FACULTY</span><strong>Faculty of Informatics and Computing</strong></div>
-    <div class="detail"><span>PROGRAMME</span><strong>Bachelor's Degree in Computer Science (Internet Computing)</strong></div>
-    <div class="detail"><span>CURRENT SEMESTER</span><strong>Semester 5</strong></div>
-    <div class="detail"><span>ACADEMIC FOCUS</span><strong>Computing and Network Security</strong></div>
-    <div class="detail"><span>CAREER INTEREST</span><strong>Web Application Security</strong></div>
-    <div class="detail"><span>UNIVERSITY</span><strong>UniSZA, Malaysia</strong></div>
-   </div>
-  </div>
-  <div class="subhead"><span class="eyebrow">PERSONAL INTERESTS</span><h3>Areas I Enjoy Exploring</h3></div>
-  <div class="tags">
-   <span>Web Development</span><span>Cybersecurity</span><span>Programming</span><span>Technology</span><span>Problem Solving</span><span>Network Security</span>
-  </div>
- </div>
-</section>
+          <p class="hero-intro">Hello, I'm</p>
+          <h1 class="hero-name">Nur <span>Ainaa</span></h1>
 
-<!-- SECTION B -->
-<section class="soft" id="career">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION B · CAREER EXPLORATION</span>
-   <h2>Exploring My <span>Career Options</span></h2>
-   <p>The computing industry offers different career paths. Exploring them helps me understand where my interests and abilities may lead.</p>
-  </div>
-  <div class="career-grid">
-   <article class="career">
-    <div class="career-icon"><i class="fa-solid fa-code"></i></div>
-    <span class="career-label">CAREER OPTION 01</span>
-    <h3>Web Developer</h3>
-    <p>Web developers design, build and maintain websites and web applications. They work with programming languages, databases and user interfaces to create functional digital solutions.</p>
-    <span class="selected">WEB DEVELOPMENT</span>
-   </article>
-   <article class="career featured">
-    <div class="career-icon"><i class="fa-solid fa-shield-halved"></i></div>
-    <span class="career-label">CAREER OPTION 02</span>
-    <h3>Web Application Security Specialist</h3>
-    <p>This role focuses on identifying vulnerabilities, evaluating application security and recommending ways to protect web applications from cyber threats.</p>
-    <span class="selected">MY SELECTED CAREER</span>
-   </article>
-   <article class="career">
-    <div class="career-icon"><i class="fa-solid fa-user-shield"></i></div>
-    <span class="career-label">CAREER OPTION 03</span>
-    <h3>Cybersecurity Analyst</h3>
-    <p>Cybersecurity analysts monitor systems, investigate security incidents and help organisations protect their networks, systems and digital information.</p>
-    <span class="selected">SECURITY OPERATIONS</span>
-   </article>
-  </div>
- </div>
-</section>
+          <h2 class="hero-role">Future Web Application Security Specialist</h2>
 
-<!-- SECTION C -->
-<section class="dark" id="security">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION C · MY CAREER DIRECTION</span>
-   <h2>My Selected <span>Career Path</span></h2>
-   <p>Protecting applications. Building digital trust.</p>
-  </div>
-  <div class="security-grid">
-   <div class="security-panel">
-    <h3>Web Application Security Specialist</h3>
-    <p>I am interested in this career because web applications are widely used to store, process and exchange information. Without proper security, applications may expose users and organisations to threats such as unauthorised access, data breaches and application vulnerabilities.</p>
-    <p style="margin-top:14px">This career allows me to combine my interest in web development with my growing knowledge of cybersecurity. I would like to contribute to developing safer and more reliable digital experiences.</p>
-   </div>
-   <div class="security-list">
-    <article class="security-item"><h4><i class="fa-solid fa-bug"></i> Identify Vulnerabilities</h4><p>Examine applications to identify weaknesses that could be exploited by attackers.</p></article>
-    <article class="security-item"><h4><i class="fa-solid fa-lock"></i> Protect User Data</h4><p>Support secure authentication, access control and appropriate data protection.</p></article>
-    <article class="security-item"><h4><i class="fa-solid fa-code"></i> Secure Coding</h4><p>Encourage secure development practices throughout the application lifecycle.</p></article>
-    <article class="security-item"><h4><i class="fa-solid fa-magnifying-glass-chart"></i> Security Assessment</h4><p>Review application security and recommend improvements based on identified risks.</p></article>
-   </div>
-  </div>
-  <div class="security-panel" style="margin-top:22px">
-   <h3>Connection to Computer Network Security</h3>
-   <p>Web application security is closely connected to computer network security because applications communicate through networks and exchange information between users, servers and databases. Understanding network communication, access control, secure protocols and common attack methods helps security professionals protect applications more effectively. Therefore, the knowledge gained from computer network security provides an important foundation for this career.</p>
-  </div>
- </div>
-</section>
+          <p class="hero-description">
+            A Computer Science student at Universiti Sultan Zainal Abidin
+            with an interest in web development, technology and cybersecurity.
+            I am continuously learning to build digital experiences that are
+            useful, reliable and secure.
+          </p>
 
-<!-- SECTION D -->
-<section id="future">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION D · FUTURE PROSPECTS</span>
-   <h2>Technology & <span>Future Developments</span></h2>
-   <p>New technologies continue to influence how web applications are developed, maintained and protected.</p>
-  </div>
-  <div class="future-grid">
-   <article class="future-card"><span class="future-tag">DEVELOPMENT 01</span><h3>Artificial Intelligence in Cybersecurity</h3><p>Artificial intelligence can assist security teams in analysing large volumes of data, identifying unusual patterns and detecting possible threats. However, AI tools also require careful monitoring because their results may not always be accurate.</p></article>
-   <article class="future-card"><span class="future-tag">DEVELOPMENT 02</span><h3>Secure Software Development</h3><p>Security is increasingly considered throughout software development. Developers need to include security practices during planning, coding, testing and maintenance rather than treating security as a final step.</p></article>
-   <article class="future-card"><span class="future-tag">DEVELOPMENT 03</span><h3>Cloud Application Security</h3><p>The growing use of cloud platforms increases the importance of protecting cloud-based applications, identities and stored data. Security specialists need to understand cloud risks and suitable protection methods.</p></article>
-   <article class="future-card"><span class="future-tag">DEVELOPMENT 04</span><h3>Continuous Security Testing</h3><p>Security testing can be integrated into software development and deployment processes. This allows teams to identify weaknesses earlier and improve application reliability.</p></article>
-  </div>
-  <div class="future-note"><strong>Impact on My Future Career:</strong> These developments show that web application security professionals must continue learning as technology changes. I will need to improve my understanding of secure development, cloud environments, security testing and emerging cybersecurity tools to remain prepared for future industry requirements.</div>
- </div>
-</section>
+          <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">Explore My Portfolio</a>
+            <a href="#evidence" class="btn btn-outline">View My Work</a>
+          </div>
 
-<!-- SECTION E -->
-<section class="lavender" id="assessment">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION E · SELF-ASSESSMENT</span>
-   <h2>Skills & <span>Competency Gaps</span></h2>
-   <p>Understanding my current strengths helps me identify the skills I need to develop for my selected career.</p>
-  </div>
-  <p class="plan-intro">The following assessment reflects my current learning experience as a Computer Science student. The levels are self-assessments rather than formal professional certifications.</p>
-  <div class="table-wrap">
-   <table>
-    <thead><tr><th>Skill Area</th><th>Current Level</th><th>Career Requirement</th><th>Competency Gap</th><th>Improvement Action</th></tr></thead>
-    <tbody>
-     <tr><td>Programming</td><td><span class="level">Developing</span></td><td>Strong coding and secure programming</td><td>More experience with secure coding</td><td>Build projects and practise coding</td></tr>
-     <tr><td>Web Development</td><td><span class="level">Developing</span></td><td>Web architecture and application security</td><td>Advanced application development</td><td>Create complete web applications</td></tr>
-     <tr><td>Network Security</td><td><span class="level">Developing</span></td><td>Network protection and threat awareness</td><td>More practical security experience</td><td>Complete authorised security labs</td></tr>
-     <tr><td>Problem Solving</td><td><span class="level">Developing</span></td><td>Systematic security analysis</td><td>Advanced troubleshooting</td><td>Practise debugging and case studies</td></tr>
-     <tr><td>Communication</td><td><span class="level">Developing</span></td><td>Clear technical reporting</td><td>Technical presentation skills</td><td>Practise presentations and documentation</td></tr>
-     <tr><td>Security Testing</td><td><span class="level">Beginner</span></td><td>Application vulnerability assessment</td><td>Limited practical testing experience</td><td>Learn testing tools in safe environments</td></tr>
-    </tbody>
-   </table>
-  </div>
-  <p class="note">These levels represent my personal assessment as a student and are not professional certifications.</p>
-  <div class="future-note"><strong>My Main Development Priority:</strong> My main priority is to strengthen my practical understanding of application security. Although I have gained academic exposure to programming and network security, I need more opportunities to apply this knowledge through practical projects, secure coding exercises and authorised security testing activities.</div>
- </div>
-</section>
+          <p class="hero-tagline">Learning Today, Securing Tomorrow.</p>
+        </div>
 
-<!-- SECTION F -->
-<section id="plan">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION F · PERSONAL DEVELOPMENT PLAN</span>
-   <h2>My Roadmap to <span>Success</span></h2>
-   <p>A practical development plan to help me move from academic learning towards my career goal.</p>
-  </div>
-  <p class="plan-intro">My career development journey, from strengthening academic knowledge to becoming a professional in web application security.</p>
-  <div class="timeline">
-   <article class="plan"><span class="year">2026 · SEMESTER 5</span><h3>Strengthen My Academic Foundation</h3><p>Improve my understanding of programming, web development, databases and computer network security through coursework, assignments and practical exercises.</p><span class="target">TARGET: Stronger technical foundation</span><i class="fa-solid fa-arrow-right plan-arrow"></i></article>
-   <article class="plan"><span class="year">2027</span><h3>Develop Practical Security Skills</h3><p>Build web application projects, practise secure coding, explore application security concepts and complete beginner-level security exercises in authorised environments.</p><span class="target">TARGET: Practical project experience</span><i class="fa-solid fa-arrow-right plan-arrow"></i></article>
-   <article class="plan"><span class="year">FINAL YEAR</span><h3>Prepare for Industry Experience</h3><p>Complete academic projects, improve my technical portfolio, prepare a professional resume and apply for relevant internship opportunities.</p><span class="target">TARGET: Career readiness</span><i class="fa-solid fa-arrow-right plan-arrow"></i></article>
-   <article class="plan"><span class="year">AFTER GRADUATION</span><h3>Begin My Professional Journey</h3><p>Apply for entry-level opportunities in web development, application security or cybersecurity and gain experience working with professional teams.</p><span class="target">TARGET: First professional opportunity</span><i class="fa-solid fa-arrow-right plan-arrow"></i></article>
-   <article class="plan"><span class="year">LONG TERM</span><h3>Become a Web Application Security Specialist</h3><p>Continue developing specialised knowledge, gain relevant industry experience and contribute to protecting web applications and digital information.</p><span class="target">TARGET: Professional career goal</span></article>
-  </div>
- </div>
-</section>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="profile.jpg" alt="Portrait of Nur Ainaa"
+              class="profile-image">
+          </div>
+          <div class="portrait-label">
+            <strong>Nur Ainaa Binti Mohd Ariff</strong>
+            <span>Computer Science Student</span>
+          </div>
+          <div class="decor decor-one"></div>
+          <div class="decor decor-two"></div>
+        </div>
+      </div>
+    </section>
 
-<!-- SECTION G -->
-<section class="soft" id="reflection">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION G · PERSONAL REFLECTION</span>
-   <h2>My Learning <span>Journey</span></h2>
-   <p>Reflecting on my experiences, progress and future aspirations.</p>
-  </div>
-  <article class="reflection">
-   <p>Throughout my Computer Science journey, I have realised that learning technology involves more than understanding theories and completing assignments. It also requires patience, problem-solving, teamwork and the willingness to explore unfamiliar challenges.</p>
-   <p>My academic experiences have introduced me to different areas of computing, including programming, web development, databases and computer networks. These experiences have helped me discover my interest in web application security and understand why protecting digital information is important.</p>
-   <p>I also recognise that there are areas where I still need to improve. In particular, I want to gain more practical experience in secure coding, vulnerability assessment and application security testing. I understand that these skills require continuous practice and learning.</p>
-   <p>Preparing this portfolio has encouraged me to evaluate my current abilities and think more carefully about my future direction. I hope to use the knowledge and experiences gained during my degree as a foundation for my professional development.</p>
-   <p>My goal is to become a confident and responsible computing professional who can contribute to creating safer digital applications. I believe that consistent effort, curiosity and continuous improvement will help me move closer to this goal.</p>
-   <p><strong>My commitment:</strong> To keep learning, strengthen my technical skills and work towards becoming a responsible computing professional.</p>
-  </article>
- </div>
-</section>
+    <!-- ABOUT -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">GET TO KNOW ME</p>
+          <h2>About <span>Me</span></h2>
+          <p>A little introduction about my background, experience and interests.</p>
+        </div>
 
-<!-- SECTION H -->
-<section id="evidence">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">SECTION H · SUPPORTING EVIDENCE</span>
-   <h2>My Projects & <span>Experiences</span></h2>
-   <p>A selection of academic projects and activities that reflect my learning and personal development.</p>
-  </div>
-  <div class="evidence-grid">
-   <article class="evidence"><img src="iot-project.jpg" alt="Smart Study Planner project"><div class="evidence-body"><h3>Smart Study Planner</h3><p>An IoT-based academic project designed to support study monitoring and progress tracking through connected components.</p><span class="evidence-label">IoT Project</span></div></article>
-   <article class="evidence"><img src="campus-system.jpg" alt="Campus Lost and Found system"><div class="evidence-body"><h3>Campus Lost & Found System</h3><p>A campus-based system development project intended to organise lost and found information and support item recovery.</p><span class="evidence-label">Web Development</span></div></article>
-   <article class="evidence"><img src="currency-converter.jpg" alt="Java currency converter"><div class="evidence-body"><h3>Java Currency Converter</h3><p>A group programming project involving Java, data retrieval, currency conversion and input validation.</p><span class="evidence-label">Programming Project</span></div></article>
-   <article class="evidence"><img src="robopro-team.jpg" alt="Ropobro team activity"><div class="evidence-body"><h3>Ropobro Programme</h3><p>Involvement as a transportation committee member, supporting coordination, responsibility and teamwork.</p><span class="evidence-label">Committee Experience</span></div></article>
-   <article class="evidence"><img src="sukum.jpg" alt="SUKUM participation"><div class="evidence-body"><h3>SUKUM</h3><p>Participation in university sports activities, encouraging discipline, commitment and teamwork.</p><span class="evidence-label">Sports Activity</span></div></article>
-   <article class="evidence"><img src="tm-marathon.jpg" alt="Terengganu Marathon 2026"><div class="evidence-body"><h3>Terengganu Marathon 2026</h3><p>Participation in a sporting event that encouraged perseverance, determination and personal discipline.</p><span class="evidence-label">Sports Activity</span></div></article>
-  </div>
-  <div class="certificate-box">
-   <h3><i class="fa-solid fa-award"></i> SUKIPT Certificate</h3>
-   <p>Supporting evidence of my participation in SUKIPT.</p>
-   <img src="certificate-sukipt.jpg" alt="SUKIPT participation certificate">
-  </div>
- </div>
-</section>
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>My Background</h3>
+            <p>
+              My name is Nur Ainaa Binti Mohd Ariff. I am currently pursuing
+              a Bachelor's Degree in Computer Science (Internet Computing)
+              at Universiti Sultan Zainal Abidin (UniSZA), and I am now in
+              Semester 5.
+            </p>
+            <p>
+              Throughout my studies, I have gained exposure to programming,
+              web development, databases, networking and information security.
+              These learning experiences have encouraged me to explore how
+              technology can be developed and protected.
+            </p>
+            <p>
+              Besides academic activities, I have also gained working
+              experience in customer service through part-time jobs as a
+              cashier in different businesses. These experiences helped me
+              develop communication, teamwork and problem-solving skills.
+            </p>
+          </div>
 
-<!-- REFERENCES -->
-<section class="lavender" id="references">
- <div class="container">
-  <div class="heading">
-   <span class="eyebrow">ACADEMIC SOURCES</span>
-   <h2>References & <span>Resources</span></h2>
-   <p>Selected professional resources supporting my understanding of application security and cybersecurity practices.</p>
-  </div>
-  <div class="reference-list">
-   <ol>
-    <li>OWASP Foundation. (2021). <em>OWASP Top 10:2021.</em> <a href="https://owasp.org/Top10/" target="_blank" rel="noopener">https://owasp.org/Top10/</a></li>
-    <li>OWASP Foundation. (n.d.). <em>Application Security Verification Standard (ASVS).</em> <a href="https://owasp.org/www-project-application-security-verification-standard/" target="_blank" rel="noopener">OWASP ASVS</a></li>
-    <li>National Institute of Standards and Technology. (2024). <em>The NIST Cybersecurity Framework (CSF) 2.0.</em> <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">NIST Cybersecurity Framework</a></li>
-    <li>Cybersecurity and Infrastructure Security Agency. (n.d.). <em>Secure by Design.</em> <a href="https://www.cisa.gov/securebydesign" target="_blank" rel="noopener">CISA Secure by Design</a></li>
-   </ol>
-  </div>
- </div>
-</section>
+          <div class="about-details">
+            <div class="detail-card">
+              <span class="detail-icon">🎓</span>
+              <div><h4>Education</h4><p>Bachelor's Degree in Computer Science (Internet Computing)</p></div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">🏫</span>
+              <div><h4>University</h4><p>Universiti Sultan Zainal Abidin (UniSZA)</p></div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">💻</span>
+              <div><h4>Area of Interest</h4><p>Web Development and Cybersecurity</p></div>
+            </div>
+            <div class="detail-card">
+              <span class="detail-icon">🌱</span>
+              <div><h4>Personal Goal</h4><p>To become a skilled and responsible technology professional.</p></div>
+            </div>
+          </div>
+        </div>
 
-</main>
+        <div class="experience-block">
+          <h3>Additional Experience & Activities</h3>
+          <div class="info-grid">
+            <article class="info-card">
+              <h4>Part-Time Work</h4>
+              <p>Cashier experience at SMO, bakery, clothing shop and tudung shop.</p>
+            </article>
+            <article class="info-card">
+              <h4>Club Involvement</h4>
+              <p>Ordinary member of Codex.</p>
+            </article>
+            <article class="info-card">
+              <h4>University Activities</h4>
+              <p>Programme, technical, volunteer, sports and sulam activities.</p>
+            </article>
+            <article class="info-card">
+              <h4>Committee Role</h4>
+              <p>AJK Pengangkutan Ropobro.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<footer>
- <div class="container">
-  <div class="footer-content">
-   <div><strong>Nur Ainaa Binti Mohd Ariff</strong><p>Learning Today, Securing Tomorrow.</p><p>Computer Science · UniSZA</p></div>
-   <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#career">Career</a><a href="#evidence">Evidence</a><a href="#references">References</a></div>
-  </div>
-  <div class="footer-bottom">© <span id="currentYear"></span> Nur Ainaa Binti Mohd Ariff. Computer Science E-Portfolio. All Rights Reserved.</div>
- </div>
-</footer>
+    <!-- CAREER -->
+    <section class="section" id="career">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MY FUTURE DIRECTION</p>
+          <h2>Career <span>Exploration</span></h2>
+          <p>Exploring career opportunities that connect computing and security.</p>
+        </div>
 
-<a class="back-top" href="#home" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+        <div class="career-grid">
+          <article class="career-card">
+            <div class="career-number">01</div>
+            <h3>Web Developer</h3>
+            <p>
+              Develops and maintains websites and web applications by
+              combining programming, design and user requirements.
+            </p>
+          </article>
 
-<script>
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+          <article class="career-card career-featured">
+            <div class="career-number">02</div>
+            <span class="career-tag">MY SELECTED CAREER</span>
+            <h3>Web Application Security Specialist</h3>
+            <p>
+              Focuses on identifying vulnerabilities, improving application
+              security and helping developers protect web systems against
+              potential cyber threats.
+            </p>
+          </article>
 
-menuBtn.addEventListener("click", function () {
- navLinks.classList.toggle("open");
- const icon = menuBtn.querySelector("i");
- icon.classList.toggle("fa-bars");
- icon.classList.toggle("fa-xmark");
-});
+          <article class="career-card">
+            <div class="career-number">03</div>
+            <h3>Cybersecurity Analyst</h3>
+            <p>
+              Monitors systems, investigates security incidents and supports
+              organisations in protecting their digital information.
+            </p>
+          </article>
+        </div>
 
-document.querySelectorAll(".nav-links a").forEach(function(link) {
- link.addEventListener("click", function() {
-  navLinks.classList.remove("open");
-  const icon = menuBtn.querySelector("i");
-  icon.classList.add("fa-bars");
-  icon.classList.remove("fa-xmark");
- });
-});
+        <div class="career-focus">
+          <div>
+            <p class="eyebrow">MY CAREER CHOICE</p>
+            <h3>Web Application Security Specialist</h3>
+          </div>
+          <p>
+            I am interested in this career because it combines web development
+            with cybersecurity. I want to understand how applications work
+            while learning how to identify weaknesses and build safer
+            digital solutions.
+          </p>
+        </div>
 
-document.getElementById("currentYear").textContent = new Date().getFullYear();
-</script>
+        <div class="career-requirements">
+          <h3>Key Skills and Requirements</h3>
+          <div class="requirement-grid">
+            <div><span>01</span><h4>Programming</h4><p>Understanding programming languages and web technologies.</p></div>
+            <div><span>02</span><h4>Security Knowledge</h4><p>Understanding common web vulnerabilities and security principles.</p></div>
+            <div><span>03</span><h4>Problem Solving</h4><p>Analysing issues and identifying suitable solutions.</p></div>
+            <div><span>04</span><h4>Communication</h4><p>Explaining technical findings clearly and working with a team.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- FUTURE TRENDS -->
+    <section class="section section-light" id="trends">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">THE TECHNOLOGY LANDSCAPE</p>
+          <h2>Future <span>Developments</span></h2>
+          <p>Important developments that may influence my chosen career.</p>
+        </div>
+
+        <div class="trend-grid">
+          <article class="trend-card">
+            <span class="trend-icon">🤖</span>
+            <h3>AI in Cybersecurity</h3>
+            <p>Artificial intelligence can support threat detection and help security teams analyse unusual activities.</p>
+          </article>
+          <article class="trend-card">
+            <span class="trend-icon">🔐</span>
+            <h3>Secure Software Development</h3>
+            <p>Security practices are increasingly integrated throughout the software development lifecycle.</p>
+          </article>
+          <article class="trend-card">
+            <span class="trend-icon">☁️</span>
+            <h3>Cloud Application Security</h3>
+            <p>As more services move to cloud platforms, protecting applications and data becomes increasingly important.</p>
+          </article>
+          <article class="trend-card">
+            <span class="trend-icon">🧪</span>
+            <h3>Continuous Security Testing</h3>
+            <p>Regular testing helps identify weaknesses earlier and supports more secure application releases.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELF ASSESSMENT -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">KNOWING MY STRENGTHS</p>
+          <h2>Self Assessment & <span>Competency Gaps</span></h2>
+          <p>Reviewing my current abilities and areas that need further development.</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="assessment-table">
+            <thead>
+              <tr>
+                <th>Skill Area</th>
+                <th>Current Level</th>
+                <th>Career Requirement</th>
+                <th>Competency Gap</th>
+                <th>Improvement Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Programming</td>
+                <td>Basic to Intermediate</td>
+                <td>Strong programming and coding practices</td>
+                <td>Need more practice with complex applications</td>
+                <td>Build more web-based projects and practise coding.</td>
+              </tr>
+              <tr>
+                <td>Web Development</td>
+                <td>Basic to Intermediate</td>
+                <td>Ability to develop and maintain web applications</td>
+                <td>Need deeper knowledge of application architecture</td>
+                <td>Improve HTML, CSS, JavaScript and backend skills.</td>
+              </tr>
+              <tr>
+                <td>Cybersecurity</td>
+                <td>Basic</td>
+                <td>Understanding of web vulnerabilities and security testing</td>
+                <td>Limited practical exposure to security testing</td>
+                <td>Study OWASP resources and practise in safe lab environments.</td>
+              </tr>
+              <tr>
+                <td>Problem Solving</td>
+                <td>Developing</td>
+                <td>Ability to analyse and resolve technical issues</td>
+                <td>Need more experience with unfamiliar problems</td>
+                <td>Practise debugging and complete technical challenges.</td>
+              </tr>
+              <tr>
+                <td>Communication</td>
+                <td>Developing</td>
+                <td>Clear technical communication and teamwork</td>
+                <td>Need more confidence in technical discussions</td>
+                <td>Participate in group projects and presentations.</td>
+              </tr>
+              <tr>
+                <td>Teamwork</td>
+                <td>Developing</td>
+                <td>Collaborate effectively with different team members</td>
+                <td>Need more experience in structured team projects</td>
+                <td>Take part in collaborative academic and extracurricular activities.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          The assessment reflects my current learning progress and identifies
+          areas that I plan to strengthen before entering the industry.
+        </p>
+      </div>
+    </section>
+
+    <!-- DEVELOPMENT PLAN -->
+    <section class="section section-light" id="plan">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MY ROADMAP</p>
+          <h2>Personal Development <span>Plan</span></h2>
+          <p>A step-by-step plan to prepare myself for a career in web application security.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker">01</div>
+            <div class="timeline-card">
+              <span class="timeline-period">2026 · Semester 5</span>
+              <h3>Strengthen the Fundamentals</h3>
+              <ul>
+                <li>Improve programming and web development skills.</li>
+                <li>Understand basic network and application security.</li>
+                <li>Complete academic projects and document my learning.</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="timeline-arrow">↓</div>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">02</div>
+            <div class="timeline-card">
+              <span class="timeline-period">2027 · Next Academic Stage</span>
+              <h3>Develop Practical Skills</h3>
+              <ul>
+                <li>Build more complete web applications.</li>
+                <li>Explore OWASP Top 10 and secure coding practices.</li>
+                <li>Practise identifying common vulnerabilities in safe environments.</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="timeline-arrow">↓</div>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">03</div>
+            <div class="timeline-card">
+              <span class="timeline-period">Final Year</span>
+              <h3>Apply Knowledge Through Projects</h3>
+              <ul>
+                <li>Complete a final-year project related to computing.</li>
+                <li>Apply secure development principles in project work.</li>
+                <li>Prepare a portfolio that demonstrates my technical abilities.</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="timeline-arrow">↓</div>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">04</div>
+            <div class="timeline-card">
+              <span class="timeline-period">After Graduation</span>
+              <h3>Gain Industry Experience</h3>
+              <ul>
+                <li>Apply for relevant internships or entry-level positions.</li>
+                <li>Learn from experienced developers and security professionals.</li>
+                <li>Continue developing practical and professional skills.</li>
+              </ul>
+            </div>
+          </article>
+
+          <div class="timeline-arrow">↓</div>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">05</div>
+            <div class="timeline-card">
+              <span class="timeline-period">Long-Term Goal</span>
+              <h3>Become a Web Application Security Specialist</h3>
+              <ul>
+                <li>Develop deeper expertise in application security.</li>
+                <li>Work towards relevant professional certifications.</li>
+                <li>Contribute to building safer and more reliable applications.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFLECTION -->
+    <section class="section" id="reflection">
+      <div class="container reflection-box">
+        <p class="eyebrow">LOOKING BACK, MOVING FORWARD</p>
+        <h2>Personal <span>Reflection</span></h2>
+        <p>
+          Preparing this e-portfolio has helped me reflect on my academic
+          journey, current abilities and future career direction. Through
+          my studies and project experiences, I have realised that becoming
+          a professional in computing requires more than technical knowledge.
+          Communication, teamwork, responsibility and continuous learning
+          are also important.
+        </p>
+        <p>
+          Although I still have areas to improve, I believe that consistent
+          practice and real project experience will help me become more
+          confident. My goal is to keep learning and work towards a career
+          where I can contribute to developing secure and useful web
+          applications.
+        </p>
+      </div>
+    </section>
+
+    <!-- EVIDENCE -->
+    <section class="section section-light" id="evidence">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">MY LEARNING JOURNEY</p>
+          <h2>Supporting <span>Evidence</span></h2>
+          <p>Selected projects, activities and achievements that represent my experiences.</p>
+        </div>
+
+        <div class="evidence-grid">
+          <article class="evidence-card">
+            <img src="iot-project.jpg" alt="Smart Study Planner IoT project" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">IoT Project</span>
+              <h3>Smart Study Planner</h3>
+              <p>A study progress and focus monitoring project using electronic components and sensors.</p>
+            </div>
+          </article>
+
+          <article class="evidence-card">
+            <img src="campus-system.jpg" alt="Campus system project" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">Web Development</span>
+              <h3>Campus Lost & Found</h3>
+              <p>A campus-based system concept designed to support lost item reporting and management.</p>
+            </div>
+          </article>
+
+          <article class="evidence-card">
+            <img src="currency-converter.jpg" alt="Currency converter project" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">Java Project</span>
+              <h3>Currency Converter</h3>
+              <p>A group project involving currency data retrieval, processing and conversion.</p>
+            </div>
+          </article>
+
+          <article class="evidence-card">
+            <img src="robopro-team.jpg" alt="Ropobro team activity" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">Team Activity</span>
+              <h3>Ropobro</h3>
+              <p>Team involvement and experience as a committee member for transportation.</p>
+            </div>
+          </article>
+
+          <article class="evidence-card">
+            <img src="sukum.jpg" alt="SUKUM sports participation" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">Sports</span>
+              <h3>SUKUM</h3>
+              <p>Participation in a university sports activity.</p>
+            </div>
+          </article>
+
+          <article class="evidence-card">
+            <img src="tm-marathon.jpg" alt="Terengganu Marathon 2026" loading="lazy">
+            <div class="evidence-content">
+              <span class="evidence-type">Sports</span>
+              <h3>Terengganu Marathon 2026</h3>
+              <p>An experience that encouraged discipline, commitment and perseverance.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="certificate-section">
+          <div class="certificate-text">
+            <p class="eyebrow">CERTIFICATE</p>
+            <h3>SUKIPT Participation</h3>
+            <p>
+              This certificate represents my participation in SUKIPT and
+              reflects my involvement in university sports activities.
+            </p>
+            <a class="btn btn-primary" href="certificate-sukipt.jpg" target="_blank" rel="noopener">
+              View Certificate
+            </a>
+          </div>
+          <a class="certificate-image-link" href="certificate-sukipt.jpg" target="_blank" rel="noopener">
+            <img src="certificate-sukipt.jpg" alt="SUKIPT certificate" loading="lazy">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFERENCES -->
+    <section class="section" id="references">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING RESOURCES</p>
+          <h2>References</h2>
+          <p>Selected resources related to web application security and cybersecurity.</p>
+        </div>
+
+        <div class="references-list">
+          <article class="reference-item">
+            <span>01</span>
+            <div>
+              <h3>OWASP Top 10 (2021)</h3>
+              <p>Open Worldwide Application Security Project. Awareness document for web application security risks.</p>
+              <a href="https://owasp.org/Top10/" target="_blank" rel="noopener">Visit OWASP Top 10 ↗</a>
+            </div>
+          </article>
+
+          <article class="reference-item">
+            <span>02</span>
+            <div>
+              <h3>OWASP Application Security Verification Standard</h3>
+              <p>A framework for testing web application security controls and requirements.</p>
+              <a href="https://owasp.org/www-project-application-security-verification-standard/" target="_blank" rel="noopener">Visit OWASP ASVS ↗</a>
+            </div>
+          </article>
+
+          <article class="reference-item">
+            <span>03</span>
+            <div>
+              <h3>NIST Cybersecurity Framework 2.0 (2024)</h3>
+              <p>A framework that helps organisations manage and reduce cybersecurity risks.</p>
+              <a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener">Visit NIST ↗</a>
+            </div>
+          </article>
+
+          <article class="reference-item">
+            <span>04</span>
+            <div>
+              <h3>CISA Secure by Design</h3>
+              <p>Guidance that encourages security to be considered throughout product development.</p>
+              <a href="https://www.cisa.gov/securebydesign" target="_blank" rel="noopener">Visit CISA ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#home" class="logo footer-logo">NA<span>.</span></a>
+      <p>Nur Ainaa Binti Mohd Ariff</p>
+      <p class="footer-small">Learning Today, Securing Tomorrow.</p>
+      <p class="copyright">© <span id="year"></span> Nur Ainaa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
