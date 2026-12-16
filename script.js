@@ -1,72 +1,36 @@
 
-document.addEventListener("DOMContentLoaded", () => {
-  const menuToggle = document.getElementById("menuToggle");
-  const navLinks = document.getElementById("navLinks");
-  const backToTop = document.getElementById("backToTop");
-  const year = document.getElementById("year");
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-  // Automatic copyright year
-  if (year) {
-    year.textContent = new Date().getFullYear();
-  }
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("open");
 
-  // Mobile navigation
-  if (menuToggle && navLinks) {
-    menuToggle.addEventListener("click", () => {
-      const isOpen = navLinks.classList.toggle("open");
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation menu" : "Open navigation menu"
-      );
-    });
-
-    navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-      });
-    });
-  }
-
-  // Back to top button
-  window.addEventListener("scroll", () => {
-    if (backToTop) {
-      backToTop.classList.toggle("visible", window.scrollY > 400);
-    }
+    menuToggle.textContent =
+      navLinks.classList.contains("open") ? "×" : "☰";
   });
 
-  if (backToTop) {
-    backToTop.addEventListener("click", () => {
-      window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-      });
+  document.querySelectorAll(".nav-links a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      navLinks.classList.remove("open");
+      menuToggle.textContent = "☰";
     });
-  }
+  });
+}
 
-  // Highlight the current navigation section
-  const sections = document.querySelectorAll("main section[id]");
-  const navigationLinks = document.querySelectorAll(".nav-links a");
+const yearElement = document.getElementById("year");
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          navigationLinks.forEach((link) => {
-            link.classList.toggle(
-              "active",
-              link.getAttribute("href") === `#${entry.target.id}`
-            );
-          });
-        }
-      });
-    },
-    {
-      rootMargin: "-30% 0px -60% 0px"
-    }
-  );
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
 
-  sections.forEach((section) => observer.observe(section));
-});
+const backToTop = document.getElementById("backToTop");
+
+if (backToTop) {
+  backToTop.addEventListener("click", function () {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+}
